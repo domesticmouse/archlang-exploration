@@ -1,0 +1,58 @@
+plan "35 m² Studio Flat" {
+  units mm
+  grid 100
+  north up
+  paper A4 landscape
+  scale 1:100
+  dims auto all
+  schedule rooms
+  legend
+
+  let TOTAL_W = 7200
+  let TOTAL_H = 5200
+  let SERVICE_W = 2300
+  let BATH_H = 2600
+  let MAIN_W = TOTAL_W - SERVICE_W
+  let HALL_H = TOTAL_H - BATH_H
+
+  room id=bath at (0, 0) size SERVICE_W x BATH_H label "Bathroom" uses bath
+  room id=hall below bath size SERVICE_W x HALL_H label "Entrance Hall" uses hall
+  room id=studio right-of bath size MAIN_W x TOTAL_H label "Living / Sleeping" uses living
+
+  walls from rooms exterior 200 partition 100
+
+  door id=d_front on hall.bottom at center width 900 swing into hall
+  door id=d_bath between hall and bath at center width 850 swing into bath
+  door id=d_studio between hall and studio at center width 900 swing into studio
+  window id=w_studio_s on studio.bottom width 1800
+  window id=w_studio_e on studio.right at 1700 from start width 1500
+  window id=w_bath on bath.left width 800
+
+  # Bathroom fixtures
+  furniture id=bath_shower shower in bath anchor top-right flush size 900x900
+  furniture id=bath_wc wc against bath.top offset 600 size 400x700 in bath
+  furniture id=bath_basin basin against bath.right offset 1800 size 500x400 in bath
+
+  # Entrance hall storage
+  furniture id=hall_coats shoe_cabinet against hall.left offset 1300 size 800x300 in hall
+
+  # Studio kitchenette along studio.top (4900 mm wide; offset from start of studio.top)
+  furniture id=k_fridge fridge against studio.top offset 600 size 600x600 in studio
+  furniture id=k_sink kitchen_sink against studio.top offset 1300 size 800x600 in studio
+  furniture id=k_counter counter against studio.top offset 2000 size 600x600 in studio
+  furniture id=k_stove stove against studio.top offset 2600 size 600x600 in studio
+  furniture id=k_washer washer against studio.top offset 3200 size 600x600 in studio
+
+  # Studio sleeping & storage
+  furniture id=studio_wardrobe wardrobe against studio.left offset 2100 size 1400x600 in studio
+  furniture id=studio_bed bed in studio anchor bottom-right flush size 1200x2000
+
+  # Studio living area
+  furniture id=studio_table coffee_table at (4700, 2900) size 1000x600 in studio
+  furniture id=studio_sofa sofa at (4300, 1800) size 1800x900 facing studio_table in studio
+
+  keep min clear studio 3500
+  keep min clear bath 1800
+  keep equal width bath hall
+  title { project "35 m² Studio Flat" }
+}

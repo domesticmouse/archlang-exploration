@@ -1,0 +1,378 @@
+{
+  "version": 1,
+  "plan": "35 m² Studio Flat",
+  "units": "mm",
+  "grid": 100,
+  "scale": "1:50",
+  "paper": {
+    "size": "A3",
+    "orientation": "landscape"
+  },
+  "dims_auto": "all",
+  "room_count": 3,
+  "total_area": 37.44,
+  "room_types": [
+    "Bathroom",
+    "Entrance",
+    "LivingRoom"
+  ],
+  "rooms": [
+    {
+      "id": "bath",
+      "label": "Bathroom",
+      "room_type": "Bathroom",
+      "uses": [
+        "bath"
+      ],
+      "x": 0,
+      "y": 0,
+      "width": 2300,
+      "height": 2600,
+      "area": 5.98,
+      "floor_polygon": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 2300,
+          "y": 0
+        },
+        {
+          "x": 2300,
+          "y": 2600
+        },
+        {
+          "x": 0,
+          "y": 2600
+        }
+      ]
+    },
+    {
+      "id": "hall",
+      "label": "Entrance Hall",
+      "room_type": "Entrance",
+      "uses": [
+        "hall"
+      ],
+      "x": 0,
+      "y": 2600,
+      "width": 2300,
+      "height": 2600,
+      "area": 5.98,
+      "floor_polygon": [
+        {
+          "x": 0,
+          "y": 2600
+        },
+        {
+          "x": 2300,
+          "y": 2600
+        },
+        {
+          "x": 2300,
+          "y": 5200
+        },
+        {
+          "x": 0,
+          "y": 5200
+        }
+      ]
+    },
+    {
+      "id": "studio",
+      "label": "Living / Sleeping",
+      "room_type": "LivingRoom",
+      "uses": [
+        "living"
+      ],
+      "x": 2300,
+      "y": 0,
+      "width": 4900,
+      "height": 5200,
+      "area": 25.48,
+      "floor_polygon": [
+        {
+          "x": 2300,
+          "y": 0
+        },
+        {
+          "x": 7200,
+          "y": 0
+        },
+        {
+          "x": 7200,
+          "y": 5200
+        },
+        {
+          "x": 2300,
+          "y": 5200
+        }
+      ]
+    }
+  ],
+  "walls": [],
+  "walls_from_rooms": {
+    "exterior": 200,
+    "partition": 100
+  },
+  "openings": [
+    {
+      "kind": "door",
+      "id": "d_front",
+      "x": 1200,
+      "y": 5200,
+      "width": 900,
+      "relation": {
+        "edge": "hall.bottom",
+        "at": "center"
+      },
+      "hinge": "left",
+      "swing": "in"
+    },
+    {
+      "kind": "door",
+      "id": "d_bath",
+      "x": 1200,
+      "y": 2600,
+      "width": 900,
+      "relation": {
+        "between": [
+          "hall",
+          "bath"
+        ],
+        "at": "center"
+      },
+      "hinge": "left",
+      "swing": "out"
+    },
+    {
+      "kind": "door",
+      "id": "d_studio",
+      "x": 2300,
+      "y": 3900,
+      "width": 900,
+      "relation": {
+        "between": [
+          "hall",
+          "studio"
+        ],
+        "at": "center"
+      },
+      "hinge": "left",
+      "swing": "out"
+    },
+    {
+      "kind": "window",
+      "id": "w_studio_s",
+      "x": 4800,
+      "y": 5200,
+      "width": 1800,
+      "relation": {
+        "edge": "studio.bottom"
+      }
+    },
+    {
+      "kind": "window",
+      "id": "w_studio_e",
+      "x": 7200,
+      "y": 1700,
+      "width": 1500,
+      "relation": {
+        "edge": "studio.right",
+        "at": "1700 from start"
+      }
+    },
+    {
+      "kind": "window",
+      "id": "w_bath",
+      "x": 0,
+      "y": 1300,
+      "width": 800,
+      "relation": {
+        "edge": "bath.left"
+      }
+    }
+  ],
+  "furniture": [
+    {
+      "category": "shower",
+      "id": "bath_shower",
+      "x": 1350,
+      "y": 100,
+      "width": 900,
+      "height": 900,
+      "room": "bath",
+      "anchor": "top-right",
+      "flush": true
+    },
+    {
+      "category": "wc",
+      "id": "bath_wc",
+      "x": 400,
+      "y": 100,
+      "width": 400,
+      "height": 700,
+      "room": "bath",
+      "against_edge": "bath.top",
+      "offset": 600
+    },
+    {
+      "category": "basin",
+      "id": "bath_basin",
+      "x": 1850,
+      "y": 1550,
+      "width": 400,
+      "height": 500,
+      "rotate": 90,
+      "room": "bath",
+      "against_edge": "bath.right",
+      "offset": 1800
+    },
+    {
+      "category": "shoe_cabinet",
+      "id": "hall_coats",
+      "x": 100,
+      "y": 3500,
+      "width": 300,
+      "height": 800,
+      "rotate": 270,
+      "room": "hall",
+      "against_edge": "hall.left",
+      "offset": 1300
+    },
+    {
+      "category": "fridge",
+      "id": "k_fridge",
+      "x": 2600,
+      "y": 100,
+      "width": 600,
+      "height": 600,
+      "room": "studio",
+      "against_edge": "studio.top",
+      "offset": 600
+    },
+    {
+      "category": "kitchen_sink",
+      "id": "k_sink",
+      "x": 3200,
+      "y": 100,
+      "width": 800,
+      "height": 600,
+      "room": "studio",
+      "against_edge": "studio.top",
+      "offset": 1300
+    },
+    {
+      "category": "counter",
+      "id": "k_counter",
+      "x": 4000,
+      "y": 100,
+      "width": 600,
+      "height": 600,
+      "room": "studio",
+      "against_edge": "studio.top",
+      "offset": 2000
+    },
+    {
+      "category": "stove",
+      "id": "k_stove",
+      "x": 4600,
+      "y": 100,
+      "width": 600,
+      "height": 600,
+      "room": "studio",
+      "against_edge": "studio.top",
+      "offset": 2600
+    },
+    {
+      "category": "washer",
+      "id": "k_washer",
+      "x": 5200,
+      "y": 100,
+      "width": 600,
+      "height": 600,
+      "room": "studio",
+      "against_edge": "studio.top",
+      "offset": 3200
+    },
+    {
+      "category": "wardrobe",
+      "id": "studio_wardrobe",
+      "x": 2350,
+      "y": 1400,
+      "width": 600,
+      "height": 1400,
+      "rotate": 270,
+      "room": "studio",
+      "against_edge": "studio.left",
+      "offset": 2100
+    },
+    {
+      "category": "bed",
+      "id": "studio_bed",
+      "x": 5900,
+      "y": 3100,
+      "width": 1200,
+      "height": 2000,
+      "rotate": 180,
+      "room": "studio",
+      "anchor": "bottom-right",
+      "flush": true
+    },
+    {
+      "category": "coffee_table",
+      "id": "studio_table",
+      "x": 4700,
+      "y": 2900,
+      "width": 1000,
+      "height": 600,
+      "room": "studio"
+    },
+    {
+      "category": "sofa",
+      "id": "studio_sofa",
+      "x": 4300,
+      "y": 1800,
+      "width": 1800,
+      "height": 900,
+      "room": "studio",
+      "facing": "studio_table"
+    }
+  ],
+  "title": {
+    "project": "35 m² Studio Flat"
+  },
+  "edges": [
+    {
+      "from": "exterior",
+      "to": "hall",
+      "via": "door",
+      "type": "front"
+    },
+    {
+      "from": "bath",
+      "to": "hall",
+      "via": "door",
+      "type": "interior"
+    },
+    {
+      "from": "hall",
+      "to": "studio",
+      "via": "door",
+      "type": "interior"
+    }
+  ],
+  "input_graph": {
+    "bath": [
+      "hall"
+    ],
+    "hall": [
+      "bath",
+      "studio"
+    ],
+    "studio": [
+      "hall"
+    ]
+  }
+}

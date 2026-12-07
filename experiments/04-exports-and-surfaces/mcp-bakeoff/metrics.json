@@ -1,0 +1,646 @@
+{
+  "cli": {
+    "s1_loop": {
+      "stage1_validate": {
+        "cmd": "archlang validate /var/folders/jr/tr7224bj5vl14n2z1cln0n340000gn/T/tmpq95yk702/s1.arch --stage rooms --json",
+        "exit": 0,
+        "stdout_bytes": 813,
+        "stderr_bytes": 0
+      },
+      "stage2_validate": {
+        "cmd": "archlang validate /var/folders/jr/tr7224bj5vl14n2z1cln0n340000gn/T/tmpq95yk702/s2.arch --stage walls --json",
+        "exit": 0,
+        "stdout_bytes": 811,
+        "stderr_bytes": 0
+      },
+      "stage3_validate": {
+        "cmd": "archlang validate /var/folders/jr/tr7224bj5vl14n2z1cln0n340000gn/T/tmpq95yk702/s3.arch --stage openings --json",
+        "exit": 0,
+        "stdout_bytes": 816,
+        "stderr_bytes": 0
+      },
+      "stage3_describe_select": {
+        "cmd": "archlang describe /var/folders/jr/tr7224bj5vl14n2z1cln0n340000gn/T/tmpq95yk702/s3.arch --select rooms,totals,doors,windows,access --json",
+        "exit": 0,
+        "stdout_bytes": 4797,
+        "stderr_bytes": 0
+      },
+      "stage3_compile_svg": {
+        "cmd": "archlang compile /var/folders/jr/tr7224bj5vl14n2z1cln0n340000gn/T/tmpq95yk702/s3.arch -o /var/folders/jr/tr7224bj5vl14n2z1cln0n340000gn/T/tmpq95yk702/s3.svg --json",
+        "exit": 0,
+        "stdout_bytes": 9371,
+        "stderr_bytes": 0
+      },
+      "stage4a_validate": {
+        "cmd": "archlang validate /var/folders/jr/tr7224bj5vl14n2z1cln0n340000gn/T/tmpq95yk702/s4a.arch --stage fixtures --json",
+        "exit": 2,
+        "stdout_bytes": 912,
+        "stderr_bytes": 0
+      },
+      "stage4a_fix_dry": {
+        "cmd": "archlang fix /var/folders/jr/tr7224bj5vl14n2z1cln0n340000gn/T/tmpq95yk702/s4a.arch --dry-run --json",
+        "exit": 2,
+        "stdout_bytes": 388,
+        "stderr_bytes": 0
+      },
+      "stage4b_validate": {
+        "cmd": "archlang validate /var/folders/jr/tr7224bj5vl14n2z1cln0n340000gn/T/tmpq95yk702/s4b.arch --stage fixtures --json",
+        "exit": 0,
+        "stdout_bytes": 2058,
+        "stderr_bytes": 0
+      },
+      "stage4b_repair": {
+        "cmd": "archlang repair /var/folders/jr/tr7224bj5vl14n2z1cln0n340000gn/T/tmpq95yk702/s4b.arch -o /var/folders/jr/tr7224bj5vl14n2z1cln0n340000gn/T/tmpq95yk702/rep.arch --json",
+        "exit": 0,
+        "stdout_bytes": 2539,
+        "stderr_bytes": 0
+      },
+      "stage4c_validate": {
+        "cmd": "archlang validate /var/folders/jr/tr7224bj5vl14n2z1cln0n340000gn/T/tmpq95yk702/s4c.arch --stage fixtures --json",
+        "exit": 0,
+        "stdout_bytes": 788,
+        "stderr_bytes": 0
+      },
+      "stage5_finish": {
+        "cmd": "archlang finish /var/folders/jr/tr7224bj5vl14n2z1cln0n340000gn/T/tmpq95yk702/s4c-fin.arch --json",
+        "exit": 0,
+        "stdout_bytes": 5003,
+        "stderr_bytes": 0
+      },
+      "stage5_validate_combined": {
+        "cmd": "archlang validate experiments/01-studio-flat/plan.arch --strict --profile residential-basic --intent experiments/01-studio-flat/intent.json --taste uk-residential-advisory --json",
+        "exit": 0,
+        "stdout_bytes": 1519,
+        "stderr_bytes": 0
+      },
+      "stage5_lint_a11y": {
+        "cmd": "archlang lint experiments/01-studio-flat/plan.arch --profile accessibility-advisory --json",
+        "exit": 0,
+        "stdout_bytes": 5936,
+        "stderr_bytes": 0
+      },
+      "stage5_score_brief": {
+        "cmd": "archlang score experiments/01-studio-flat/plan.arch --brief experiments/01-studio-flat/intent.json --json",
+        "exit": 0,
+        "stdout_bytes": 401,
+        "stderr_bytes": 0
+      },
+      "stage5_compile_svg": {
+        "cmd": "archlang compile experiments/01-studio-flat/plan.arch -o /var/folders/jr/tr7224bj5vl14n2z1cln0n340000gn/T/tmpq95yk702/fin.svg --json",
+        "exit": 0,
+        "stdout_bytes": 13463,
+        "stderr_bytes": 0
+      },
+      "stage5_compile_txt": {
+        "cmd": "archlang compile experiments/01-studio-flat/plan.arch -f txt -o /var/folders/jr/tr7224bj5vl14n2z1cln0n340000gn/T/tmpq95yk702/fin.txt --json",
+        "exit": 0,
+        "stdout_bytes": 13462,
+        "stderr_bytes": 0
+      },
+      "stage5_compile_json": {
+        "cmd": "archlang compile experiments/01-studio-flat/plan.arch -f json -o /var/folders/jr/tr7224bj5vl14n2z1cln0n340000gn/T/tmpq95yk702/fin.json --json",
+        "exit": 0,
+        "stdout_bytes": 13657,
+        "stderr_bytes": 338
+      },
+      "stage5_compile_png": {
+        "cmd": "archlang compile experiments/01-studio-flat/plan.arch -f png -o /var/folders/jr/tr7224bj5vl14n2z1cln0n340000gn/T/tmpq95yk702/fin.png --json",
+        "exit": 0,
+        "stdout_bytes": 13464,
+        "stderr_bytes": 0
+      },
+      "stage5_link": {
+        "cmd": "archlang link experiments/01-studio-flat/plan.arch --json",
+        "exit": 0,
+        "stdout_bytes": 2527,
+        "stderr_bytes": 0
+      }
+    },
+    "s2_edit1": {
+      "pre_impact_set": {
+        "cmd": "archlang impact experiments/02-studio-edits/00-baseline.arch --set BATH_H=2200 --lock studio,w_studio_s,w_studio_e,d_front,k_fridge,k_sink,k_counter,k_stove,k_washer,studio_wardrobe,studio_bed,studio_sofa,studio_table,bath_shower,bath_wc,bath_basin --json",
+        "exit": 0,
+        "stdout_bytes": 9269,
+        "stderr_bytes": 0
+      },
+      "post_impact_against": {
+        "cmd": "archlang impact experiments/02-studio-edits/01-parametric-resize.arch --against experiments/02-studio-edits/00-baseline.arch --lock studio,w_studio_s,w_studio_e,d_front,k_fridge,k_sink,k_counter,k_stove,k_washer,studio_wardrobe,studio_bed,studio_sofa,studio_table,bath_shower,bath_wc,bath_basin --json",
+        "exit": 0,
+        "stdout_bytes": 9189,
+        "stderr_bytes": 0
+      },
+      "validate_combined": {
+        "cmd": "archlang validate experiments/02-studio-edits/01-parametric-resize.arch --strict --profile residential-basic --intent experiments/01-studio-flat/intent.json --json",
+        "exit": 0,
+        "stdout_bytes": 1137,
+        "stderr_bytes": 0
+      },
+      "compile_svg": {
+        "cmd": "archlang compile experiments/02-studio-edits/01-parametric-resize.arch -o /var/folders/jr/tr7224bj5vl14n2z1cln0n340000gn/T/tmpq95yk702/s2e1.svg --json",
+        "exit": 0,
+        "stdout_bytes": 13464,
+        "stderr_bytes": 0
+      }
+    },
+    "s3_probes": {
+      "describe_facts": {
+        "cmd": "archlang describe experiments/03-two-storey-townhouse/plan.arch --facts stairs,clearances,quantities --json",
+        "exit": 0,
+        "stdout_bytes": 78282,
+        "stderr_bytes": 0
+      },
+      "describe_select_rooms_totals": {
+        "cmd": "archlang describe experiments/03-two-storey-townhouse/plan.arch --select rooms,totals,vertical --json",
+        "exit": 0,
+        "stdout_bytes": 3357,
+        "stderr_bytes": 0
+      },
+      "compile_all_levels_svg": {
+        "cmd": "archlang compile experiments/03-two-storey-townhouse/plan.arch -o /var/folders/jr/tr7224bj5vl14n2z1cln0n340000gn/T/tmpq95yk702/s3.svg --json",
+        "exit": 0,
+        "stdout_bytes": 71027,
+        "stderr_bytes": 0
+      },
+      "compile_level1_svg": {
+        "cmd": "archlang compile experiments/03-two-storey-townhouse/plan.arch --level 1 -o /var/folders/jr/tr7224bj5vl14n2z1cln0n340000gn/T/tmpq95yk702/s3-l1.svg --json",
+        "exit": 0,
+        "stdout_bytes": 70596,
+        "stderr_bytes": 0
+      }
+    },
+    "fix_parity": {
+      "cli_fix_dry": {
+        "cmd": "archlang fix experiments/04-exports-and-surfaces/mcp-bakeoff/fix-parity-probe.arch --dry-run --json",
+        "exit": 0,
+        "stdout_bytes": 1091,
+        "stderr_bytes": 0
+      }
+    },
+    "source_bytes": {
+      "stage1": 551,
+      "stage2": 598,
+      "stage3": 986,
+      "stage4a": 2219,
+      "stage4b": 2220,
+      "stage4c": 2220,
+      "s1_mcp": 2337,
+      "s2_edit1_mcp": 2337,
+      "s3_plan": 5163,
+      "fix_parity_probe": 2400
+    }
+  },
+  "mcp_calls": [
+    {
+      "call_step": 103,
+      "resp_step": 106,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "read_me",
+      "arg_keys": [],
+      "arg_bytes": 2,
+      "resp_bytes": 3610,
+      "via": "inline"
+    },
+    {
+      "call_step": 103,
+      "resp_step": 107,
+      "tool": "list_resources",
+      "mcp_tool": null,
+      "arg_keys": [],
+      "arg_bytes": 0,
+      "resp_bytes": 1774,
+      "via": "inline"
+    },
+    {
+      "call_step": 108,
+      "resp_step": 109,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "validate",
+      "arg_keys": [
+        "source",
+        "strict"
+      ],
+      "arg_bytes": 613,
+      "resp_bytes": 10306,
+      "via": "step_file:109"
+    },
+    {
+      "call_step": 108,
+      "resp_step": 110,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "validate",
+      "arg_keys": [
+        "source",
+        "strict"
+      ],
+      "arg_bytes": 662,
+      "resp_bytes": 4165,
+      "via": "inline"
+    },
+    {
+      "call_step": 111,
+      "resp_step": 113,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "validate",
+      "arg_keys": [
+        "source",
+        "strict"
+      ],
+      "arg_bytes": 1057,
+      "resp_bytes": 1907,
+      "via": "inline"
+    },
+    {
+      "call_step": 111,
+      "resp_step": 114,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "describe",
+      "arg_keys": [
+        "source"
+      ],
+      "arg_bytes": 1040,
+      "resp_bytes": 8583,
+      "via": "inline"
+    },
+    {
+      "call_step": 111,
+      "resp_step": 115,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "compile",
+      "arg_keys": [
+        "format",
+        "source"
+      ],
+      "arg_bytes": 1057,
+      "resp_bytes": 6942,
+      "via": "inline"
+    },
+    {
+      "call_step": 116,
+      "resp_step": 117,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "validate",
+      "arg_keys": [
+        "source",
+        "strict"
+      ],
+      "arg_bytes": 2313,
+      "resp_bytes": 966,
+      "via": "inline"
+    },
+    {
+      "call_step": 116,
+      "resp_step": 118,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "fix",
+      "arg_keys": [
+        "source"
+      ],
+      "arg_bytes": 2296,
+      "resp_bytes": 2686,
+      "via": "inline"
+    },
+    {
+      "call_step": 116,
+      "resp_step": 119,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "validate",
+      "arg_keys": [
+        "source",
+        "strict"
+      ],
+      "arg_bytes": 2314,
+      "resp_bytes": 1525,
+      "via": "inline"
+    },
+    {
+      "call_step": 116,
+      "resp_step": 120,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "repair",
+      "arg_keys": [
+        "source"
+      ],
+      "arg_bytes": 2297,
+      "resp_bytes": 2694,
+      "via": "inline"
+    },
+    {
+      "call_step": 121,
+      "resp_step": 122,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "validate",
+      "arg_keys": [
+        "source",
+        "strict"
+      ],
+      "arg_bytes": 2313,
+      "resp_bytes": 312,
+      "via": "inline"
+    },
+    {
+      "call_step": 121,
+      "resp_step": 123,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "finish",
+      "arg_keys": [
+        "source"
+      ],
+      "arg_bytes": 2297,
+      "resp_bytes": 4439,
+      "via": "inline"
+    },
+    {
+      "call_step": 124,
+      "resp_step": 126,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "validate",
+      "arg_keys": [
+        "intent",
+        "profile",
+        "source",
+        "strict",
+        "taste"
+      ],
+      "arg_bytes": 2819,
+      "resp_bytes": 251,
+      "via": "inline"
+    },
+    {
+      "call_step": 124,
+      "resp_step": 127,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "lint",
+      "arg_keys": [
+        "profile",
+        "source"
+      ],
+      "arg_bytes": 2463,
+      "resp_bytes": 4738,
+      "via": "inline"
+    },
+    {
+      "call_step": 124,
+      "resp_step": 128,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "score",
+      "arg_keys": [
+        "brief",
+        "source"
+      ],
+      "arg_bytes": 2734,
+      "resp_bytes": 247,
+      "via": "inline"
+    },
+    {
+      "call_step": 129,
+      "resp_step": 130,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "validate",
+      "arg_keys": [
+        "intent",
+        "profile",
+        "source",
+        "strict",
+        "taste"
+      ],
+      "arg_bytes": 2799,
+      "resp_bytes": 251,
+      "via": "inline"
+    },
+    {
+      "call_step": 129,
+      "resp_step": 131,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "score",
+      "arg_keys": [
+        "brief",
+        "source"
+      ],
+      "arg_bytes": 2714,
+      "resp_bytes": 247,
+      "via": "inline"
+    },
+    {
+      "call_step": 129,
+      "resp_step": 132,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "compile",
+      "arg_keys": [
+        "format",
+        "source"
+      ],
+      "arg_bytes": 2443,
+      "resp_bytes": 39941,
+      "via": "step_file:132"
+    },
+    {
+      "call_step": 129,
+      "resp_step": 133,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "compile",
+      "arg_keys": [
+        "format",
+        "source"
+      ],
+      "arg_bytes": 2443,
+      "resp_bytes": 939,
+      "via": "inline"
+    },
+    {
+      "call_step": 129,
+      "resp_step": 134,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "link",
+      "arg_keys": [
+        "source"
+      ],
+      "arg_bytes": 2426,
+      "resp_bytes": 2691,
+      "via": "inline"
+    },
+    {
+      "call_step": 135,
+      "resp_step": 137,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "read_me",
+      "arg_keys": [
+        "intent"
+      ],
+      "arg_bytes": 289,
+      "resp_bytes": 3610,
+      "via": "inline"
+    },
+    {
+      "call_step": 138,
+      "resp_step": 139,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "validate",
+      "arg_keys": [
+        "intent",
+        "profile",
+        "source",
+        "strict",
+        "taste"
+      ],
+      "arg_bytes": 2783,
+      "resp_bytes": 910,
+      "via": "inline"
+    },
+    {
+      "call_step": 138,
+      "resp_step": 140,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "score",
+      "arg_keys": [
+        "brief",
+        "source"
+      ],
+      "arg_bytes": 2698,
+      "resp_bytes": 415,
+      "via": "inline"
+    },
+    {
+      "call_step": 138,
+      "resp_step": 141,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "compile",
+      "arg_keys": [
+        "format",
+        "source"
+      ],
+      "arg_bytes": 2443,
+      "resp_bytes": 3497,
+      "via": "inline"
+    },
+    {
+      "call_step": 138,
+      "resp_step": 142,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "compile",
+      "arg_keys": [
+        "format",
+        "source"
+      ],
+      "arg_bytes": 2444,
+      "resp_bytes": 8005,
+      "via": "inline"
+    },
+    {
+      "call_step": 143,
+      "resp_step": 145,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "describe",
+      "arg_keys": [
+        "source"
+      ],
+      "arg_bytes": 2426,
+      "resp_bytes": 12163,
+      "via": "step_file:145"
+    },
+    {
+      "call_step": 143,
+      "resp_step": 146,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "describe",
+      "arg_keys": [
+        "source"
+      ],
+      "arg_bytes": 2426,
+      "resp_bytes": 12163,
+      "via": "step_file:146"
+    },
+    {
+      "call_step": 143,
+      "resp_step": 147,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "validate",
+      "arg_keys": [
+        "intent",
+        "profile",
+        "source",
+        "strict"
+      ],
+      "arg_bytes": 2747,
+      "resp_bytes": 528,
+      "via": "inline"
+    },
+    {
+      "call_step": 143,
+      "resp_step": 148,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "compile",
+      "arg_keys": [
+        "format",
+        "source"
+      ],
+      "arg_bytes": 2443,
+      "resp_bytes": 39936,
+      "via": "step_file:148"
+    },
+    {
+      "call_step": 154,
+      "resp_step": 155,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "fix",
+      "arg_keys": [
+        "source",
+        "unsafe"
+      ],
+      "arg_bytes": 2505,
+      "resp_bytes": 2873,
+      "via": "inline"
+    },
+    {
+      "call_step": 154,
+      "resp_step": 156,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "fix",
+      "arg_keys": [
+        "source",
+        "unsafe"
+      ],
+      "arg_bytes": 2504,
+      "resp_bytes": 2873,
+      "via": "inline"
+    },
+    {
+      "call_step": 154,
+      "resp_step": 157,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "describe",
+      "arg_keys": [
+        "source"
+      ],
+      "arg_bytes": 5334,
+      "resp_bytes": 64568,
+      "via": "step_file:157"
+    },
+    {
+      "call_step": 154,
+      "resp_step": 158,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "compile",
+      "arg_keys": [
+        "format",
+        "source"
+      ],
+      "arg_bytes": 5351,
+      "resp_bytes": 170602,
+      "via": "step_file:158"
+    },
+    {
+      "call_step": 154,
+      "resp_step": 159,
+      "tool": "call_mcp_tool",
+      "mcp_tool": "compile",
+      "arg_keys": [
+        "format",
+        "level",
+        "source"
+      ],
+      "arg_bytes": 5363,
+      "resp_bytes": 53704,
+      "via": "step_file:159"
+    }
+  ]
+}

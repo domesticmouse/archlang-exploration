@@ -1,0 +1,465 @@
+{
+  "version": 1,
+  "plan": "Two-Storey Terraced House (90 m²)",
+  "units": "mm",
+  "grid": 50,
+  "scale": "1:50",
+  "paper": {
+    "size": "A3",
+    "orientation": "portrait"
+  },
+  "site": {
+    "street": "north",
+    "hemisphere": "north"
+  },
+  "dims_auto": "all",
+  "storey_height": 2700,
+  "room_count": 4,
+  "total_area": 48,
+  "room_types": [
+    "Entrance",
+    "Bathroom",
+    "Kitchen",
+    "LivingRoom"
+  ],
+  "rooms": [
+    {
+      "id": "hall",
+      "label": "Entrance Hall",
+      "room_type": "Entrance",
+      "uses": [
+        "hall"
+      ],
+      "x": 0,
+      "y": 0,
+      "width": 3400,
+      "height": 4000,
+      "area": 13.6,
+      "floor_polygon": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 3400,
+          "y": 0
+        },
+        {
+          "x": 3400,
+          "y": 4000
+        },
+        {
+          "x": 0,
+          "y": 4000
+        }
+      ]
+    },
+    {
+      "id": "wc",
+      "label": "Cloakroom WC",
+      "room_type": "Bathroom",
+      "uses": [
+        "wc"
+      ],
+      "x": 3400,
+      "y": 2500,
+      "width": 2600,
+      "height": 1500,
+      "area": 3.9,
+      "floor_polygon": [
+        {
+          "x": 3400,
+          "y": 2500
+        },
+        {
+          "x": 6000,
+          "y": 2500
+        },
+        {
+          "x": 6000,
+          "y": 4000
+        },
+        {
+          "x": 3400,
+          "y": 4000
+        }
+      ]
+    },
+    {
+      "id": "kitchen",
+      "label": "Kitchen",
+      "room_type": "Kitchen",
+      "uses": [
+        "kitchen"
+      ],
+      "x": 3400,
+      "y": 0,
+      "width": 2600,
+      "height": 2500,
+      "area": 6.5,
+      "floor_polygon": [
+        {
+          "x": 3400,
+          "y": 0
+        },
+        {
+          "x": 6000,
+          "y": 0
+        },
+        {
+          "x": 6000,
+          "y": 2500
+        },
+        {
+          "x": 3400,
+          "y": 2500
+        }
+      ]
+    },
+    {
+      "id": "living",
+      "label": "Living / Dining",
+      "room_type": "LivingRoom",
+      "uses": [
+        "living"
+      ],
+      "x": 0,
+      "y": 4000,
+      "width": 6000,
+      "height": 4000,
+      "area": 24,
+      "floor_polygon": [
+        {
+          "x": 0,
+          "y": 4000
+        },
+        {
+          "x": 6000,
+          "y": 4000
+        },
+        {
+          "x": 6000,
+          "y": 8000
+        },
+        {
+          "x": 0,
+          "y": 8000
+        }
+      ]
+    }
+  ],
+  "walls": [],
+  "walls_from_rooms": {
+    "exterior": 200,
+    "partition": 100
+  },
+  "openings": [
+    {
+      "kind": "door",
+      "id": "d_front",
+      "x": 2750,
+      "y": 0,
+      "width": 900,
+      "relation": {
+        "edge": "hall.top",
+        "at": "2750 from start"
+      },
+      "hinge": "left",
+      "swing": "in",
+      "head": 2100
+    },
+    {
+      "kind": "door",
+      "id": "d_kitchen",
+      "x": 3400,
+      "y": 1000,
+      "width": 850,
+      "relation": {
+        "between": [
+          "hall",
+          "kitchen"
+        ],
+        "at": "1000 from start"
+      },
+      "hinge": "left",
+      "swing": "out",
+      "head": 2100
+    },
+    {
+      "kind": "door",
+      "id": "d_wc",
+      "x": 3400,
+      "y": 3250,
+      "width": 800,
+      "relation": {
+        "between": [
+          "hall",
+          "wc"
+        ],
+        "at": "750 from start"
+      },
+      "hinge": "left",
+      "swing": "out",
+      "head": 2100
+    },
+    {
+      "kind": "door",
+      "id": "d_living",
+      "x": 2700,
+      "y": 4000,
+      "width": 900,
+      "relation": {
+        "between": [
+          "hall",
+          "living"
+        ],
+        "at": "2700 from start"
+      },
+      "hinge": "left",
+      "swing": "in",
+      "head": 2100
+    },
+    {
+      "kind": "door",
+      "id": "d_patio",
+      "x": 3900,
+      "y": 8000,
+      "width": 2400,
+      "relation": {
+        "edge": "living.bottom",
+        "at": "3900 from start"
+      },
+      "door_kind": "glazed_sliding",
+      "slide": "right",
+      "open": 0.5,
+      "head": 2100
+    },
+    {
+      "kind": "window",
+      "id": "w_kitchen",
+      "x": 4700,
+      "y": 0,
+      "width": 1400,
+      "relation": {
+        "edge": "kitchen.top"
+      },
+      "window_kind": "casement",
+      "hinge": "left",
+      "head": 2100
+    },
+    {
+      "kind": "window",
+      "id": "w_living",
+      "x": 1300,
+      "y": 8000,
+      "width": 1500,
+      "relation": {
+        "edge": "living.bottom",
+        "at": "1300 from start"
+      },
+      "window_kind": "casement",
+      "hinge": "left",
+      "head": 2100
+    }
+  ],
+  "furniture": [
+    {
+      "category": "shoe_cabinet",
+      "id": "hall_coats",
+      "x": 3050,
+      "y": 1750,
+      "width": 300,
+      "height": 800,
+      "rotate": 90,
+      "room": "hall",
+      "against_edge": "hall.right",
+      "offset": 2150
+    },
+    {
+      "category": "fridge",
+      "id": "k_fridge",
+      "x": 3500,
+      "y": 1850,
+      "width": 600,
+      "height": 600,
+      "rotate": 180,
+      "room": "kitchen",
+      "against_edge": "kitchen.bottom",
+      "offset": 400
+    },
+    {
+      "category": "kitchen_sink",
+      "id": "k_sink",
+      "x": 4100,
+      "y": 1850,
+      "width": 800,
+      "height": 600,
+      "rotate": 180,
+      "room": "kitchen",
+      "against_edge": "kitchen.bottom",
+      "offset": 1100
+    },
+    {
+      "category": "counter",
+      "id": "k_counter",
+      "x": 4900,
+      "y": 1850,
+      "width": 400,
+      "height": 600,
+      "rotate": 180,
+      "room": "kitchen",
+      "against_edge": "kitchen.bottom",
+      "offset": 1700
+    },
+    {
+      "category": "stove",
+      "id": "k_stove",
+      "x": 5300,
+      "y": 1850,
+      "width": 600,
+      "height": 600,
+      "rotate": 180,
+      "room": "kitchen",
+      "against_edge": "kitchen.bottom",
+      "offset": 2200
+    },
+    {
+      "category": "washer",
+      "id": "k_washer",
+      "x": 5300,
+      "y": 900,
+      "width": 600,
+      "height": 600,
+      "rotate": 90,
+      "room": "kitchen",
+      "against_edge": "kitchen.right",
+      "offset": 1200
+    },
+    {
+      "category": "wc",
+      "id": "wc_pan",
+      "x": 4600,
+      "y": 2550,
+      "width": 400,
+      "height": 700,
+      "room": "wc",
+      "against_edge": "wc.top",
+      "offset": 1400
+    },
+    {
+      "category": "basin",
+      "id": "wc_basin",
+      "x": 5500,
+      "y": 2775,
+      "width": 400,
+      "height": 450,
+      "rotate": 90,
+      "room": "wc",
+      "against_edge": "wc.right",
+      "offset": 500
+    },
+    {
+      "category": "tv_unit",
+      "id": "living_tv",
+      "x": 100,
+      "y": 5000,
+      "width": 450,
+      "height": 1600,
+      "rotate": 270,
+      "room": "living",
+      "against_edge": "living.left",
+      "offset": 1800
+    },
+    {
+      "category": "coffee_table",
+      "id": "living_table",
+      "x": 800,
+      "y": 5500,
+      "width": 500,
+      "height": 1000,
+      "room": "living"
+    },
+    {
+      "category": "sofa",
+      "id": "living_sofa",
+      "x": 1400,
+      "y": 5000,
+      "width": 900,
+      "height": 2000,
+      "rotate": 90,
+      "room": "living",
+      "facing": "living_tv"
+    },
+    {
+      "category": "dining_table",
+      "id": "dining",
+      "x": 3900,
+      "y": 5300,
+      "width": 1600,
+      "height": 900,
+      "room": "living"
+    }
+  ],
+  "outdoor": [
+    {
+      "id": "patio",
+      "kind": "patio",
+      "x": 0,
+      "y": 8100,
+      "width": 6000,
+      "height": 2600,
+      "label": "Rear Patio"
+    }
+  ],
+  "title": {
+    "project": "Two-Storey Terraced…"
+  },
+  "edges": [
+    {
+      "from": "exterior",
+      "to": "hall",
+      "via": "door",
+      "type": "front"
+    },
+    {
+      "from": "hall",
+      "to": "kitchen",
+      "via": "door",
+      "type": "interior"
+    },
+    {
+      "from": "hall",
+      "to": "wc",
+      "via": "door",
+      "type": "interior"
+    },
+    {
+      "from": "hall",
+      "to": "living",
+      "via": "door",
+      "type": "interior"
+    },
+    {
+      "from": "exterior",
+      "to": "living",
+      "via": "door",
+      "type": "front"
+    }
+  ],
+  "input_graph": {
+    "hall": [
+      "wc",
+      "kitchen",
+      "living"
+    ],
+    "wc": [
+      "hall"
+    ],
+    "kitchen": [
+      "hall"
+    ],
+    "living": [
+      "hall"
+    ]
+  }
+}

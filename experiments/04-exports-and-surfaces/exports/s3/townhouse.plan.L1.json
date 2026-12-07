@@ -1,0 +1,473 @@
+{
+  "version": 1,
+  "plan": "Two-Storey Terraced House (90 m²)",
+  "units": "mm",
+  "grid": 50,
+  "scale": "1:50",
+  "paper": {
+    "size": "A3",
+    "orientation": "portrait"
+  },
+  "site": {
+    "street": "north",
+    "hemisphere": "north"
+  },
+  "dims_auto": "all",
+  "storey_height": 2700,
+  "room_count": 5,
+  "total_area": 48,
+  "room_types": [
+    "Entrance",
+    "Bathroom",
+    "Storage",
+    "MasterRoom"
+  ],
+  "rooms": [
+    {
+      "id": "landing",
+      "label": "Landing",
+      "room_type": "Entrance",
+      "uses": [
+        "hall"
+      ],
+      "x": 0,
+      "y": 0,
+      "width": 6000,
+      "height": 4000,
+      "polygon": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 2400,
+          "y": 0
+        },
+        {
+          "x": 2400,
+          "y": 2800
+        },
+        {
+          "x": 6000,
+          "y": 2800
+        },
+        {
+          "x": 6000,
+          "y": 4000
+        },
+        {
+          "x": 0,
+          "y": 4000
+        }
+      ],
+      "area": 13.92,
+      "floor_polygon": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 2400,
+          "y": 0
+        },
+        {
+          "x": 2400,
+          "y": 2800
+        },
+        {
+          "x": 6000,
+          "y": 2800
+        },
+        {
+          "x": 6000,
+          "y": 4000
+        },
+        {
+          "x": 0,
+          "y": 4000
+        }
+      ]
+    },
+    {
+      "id": "bath",
+      "label": "Family Bathroom",
+      "room_type": "Bathroom",
+      "uses": [
+        "bath"
+      ],
+      "x": 2400,
+      "y": 0,
+      "width": 2200,
+      "height": 2800,
+      "area": 6.16,
+      "floor_polygon": [
+        {
+          "x": 2400,
+          "y": 0
+        },
+        {
+          "x": 4600,
+          "y": 0
+        },
+        {
+          "x": 4600,
+          "y": 2800
+        },
+        {
+          "x": 2400,
+          "y": 2800
+        }
+      ]
+    },
+    {
+      "id": "store",
+      "label": "Storage",
+      "room_type": "Storage",
+      "uses": [
+        "storage"
+      ],
+      "x": 4600,
+      "y": 0,
+      "width": 1400,
+      "height": 2800,
+      "area": 3.92,
+      "floor_polygon": [
+        {
+          "x": 4600,
+          "y": 0
+        },
+        {
+          "x": 6000,
+          "y": 0
+        },
+        {
+          "x": 6000,
+          "y": 2800
+        },
+        {
+          "x": 4600,
+          "y": 2800
+        }
+      ]
+    },
+    {
+      "id": "bed1",
+      "label": "Bedroom 1",
+      "room_type": "MasterRoom",
+      "uses": [
+        "bedroom"
+      ],
+      "x": 0,
+      "y": 4000,
+      "width": 3200,
+      "height": 4000,
+      "area": 12.8,
+      "floor_polygon": [
+        {
+          "x": 0,
+          "y": 4000
+        },
+        {
+          "x": 3200,
+          "y": 4000
+        },
+        {
+          "x": 3200,
+          "y": 8000
+        },
+        {
+          "x": 0,
+          "y": 8000
+        }
+      ]
+    },
+    {
+      "id": "bed2",
+      "label": "Bedroom 2",
+      "room_type": "MasterRoom",
+      "uses": [
+        "bedroom"
+      ],
+      "x": 3200,
+      "y": 4000,
+      "width": 2800,
+      "height": 4000,
+      "area": 11.2,
+      "floor_polygon": [
+        {
+          "x": 3200,
+          "y": 4000
+        },
+        {
+          "x": 6000,
+          "y": 4000
+        },
+        {
+          "x": 6000,
+          "y": 8000
+        },
+        {
+          "x": 3200,
+          "y": 8000
+        }
+      ]
+    }
+  ],
+  "walls": [],
+  "walls_from_rooms": {
+    "exterior": 200,
+    "partition": 100
+  },
+  "openings": [
+    {
+      "kind": "door",
+      "id": "d_bath",
+      "x": 2950,
+      "y": 2800,
+      "width": 800,
+      "relation": {
+        "between": [
+          "landing",
+          "bath"
+        ],
+        "at": "550 from bath.left"
+      },
+      "door_kind": "pocket",
+      "slide": "right",
+      "open": 0.5,
+      "head": 2100
+    },
+    {
+      "kind": "door",
+      "id": "d_store",
+      "x": 5300,
+      "y": 2800,
+      "width": 800,
+      "relation": {
+        "between": [
+          "landing",
+          "store"
+        ],
+        "at": "700 from start"
+      },
+      "hinge": "left",
+      "swing": "out",
+      "head": 2100
+    },
+    {
+      "kind": "door",
+      "id": "d_bed1",
+      "x": 2400,
+      "y": 4000,
+      "width": 850,
+      "relation": {
+        "between": [
+          "landing",
+          "bed1"
+        ],
+        "at": "2400 from start"
+      },
+      "hinge": "left",
+      "swing": "in",
+      "head": 2100
+    },
+    {
+      "kind": "door",
+      "id": "d_bed2",
+      "x": 3900,
+      "y": 4000,
+      "width": 850,
+      "relation": {
+        "between": [
+          "landing",
+          "bed2"
+        ],
+        "at": "700 from start"
+      },
+      "hinge": "left",
+      "swing": "in",
+      "head": 2100
+    },
+    {
+      "kind": "window",
+      "id": "w_bath",
+      "x": 3500,
+      "y": 0,
+      "width": 1000,
+      "relation": {
+        "edge": "bath.top"
+      },
+      "window_kind": "casement",
+      "hinge": "left",
+      "head": 2100
+    },
+    {
+      "kind": "window",
+      "id": "w_bed1",
+      "x": 1600,
+      "y": 8000,
+      "width": 1600,
+      "relation": {
+        "edge": "bed1.bottom"
+      },
+      "window_kind": "casement",
+      "hinge": "left",
+      "head": 2100
+    },
+    {
+      "kind": "window",
+      "id": "w_bed2",
+      "x": 4600,
+      "y": 8000,
+      "width": 1400,
+      "relation": {
+        "edge": "bed2.bottom"
+      },
+      "window_kind": "casement",
+      "hinge": "right",
+      "head": 2100
+    }
+  ],
+  "furniture": [
+    {
+      "category": "bathtub",
+      "id": "bath_tub",
+      "x": 2450,
+      "y": 150,
+      "width": 700,
+      "height": 1700,
+      "rotate": 270,
+      "room": "bath",
+      "against_edge": "bath.left",
+      "offset": 1000
+    },
+    {
+      "category": "wc",
+      "id": "bath_wc",
+      "x": 3850,
+      "y": 1300,
+      "width": 700,
+      "height": 400,
+      "rotate": 90,
+      "room": "bath",
+      "against_edge": "bath.right",
+      "offset": 1500
+    },
+    {
+      "category": "basin",
+      "id": "bath_basin",
+      "x": 4150,
+      "y": 200,
+      "width": 400,
+      "height": 500,
+      "rotate": 90,
+      "room": "bath",
+      "against_edge": "bath.right",
+      "offset": 450
+    },
+    {
+      "category": "wardrobe",
+      "id": "suite1.wardrobe",
+      "x": 100,
+      "y": 4050,
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "category": "nightstand",
+      "id": "suite1.nightstand",
+      "x": 100,
+      "y": 5050,
+      "width": 450,
+      "height": 450,
+      "rotate": 270
+    },
+    {
+      "category": "bed",
+      "id": "suite1.bed",
+      "x": 100,
+      "y": 5600,
+      "width": 2000,
+      "height": 1500,
+      "rotate": 270
+    },
+    {
+      "category": "wardrobe",
+      "id": "suite2.wardrobe",
+      "x": 4500,
+      "y": 4050,
+      "width": 1400,
+      "height": 600,
+      "mirror": true
+    },
+    {
+      "category": "nightstand",
+      "id": "suite2.nightstand",
+      "x": 5450,
+      "y": 5050,
+      "width": 450,
+      "height": 450,
+      "rotate": 90,
+      "mirror": true
+    },
+    {
+      "category": "bed",
+      "id": "suite2.bed",
+      "x": 3900,
+      "y": 5600,
+      "width": 2000,
+      "height": 1000,
+      "rotate": 90,
+      "mirror": true
+    }
+  ],
+  "title": {
+    "project": "Two-Storey Terraced…"
+  },
+  "edges": [
+    {
+      "from": "landing",
+      "to": "bath",
+      "via": "door",
+      "type": "interior"
+    },
+    {
+      "from": "landing",
+      "to": "store",
+      "via": "door",
+      "type": "interior"
+    },
+    {
+      "from": "landing",
+      "to": "bed1",
+      "via": "door",
+      "type": "interior"
+    },
+    {
+      "from": "landing",
+      "to": "bed2",
+      "via": "door",
+      "type": "interior"
+    }
+  ],
+  "input_graph": {
+    "landing": [
+      "bath",
+      "store",
+      "bed1",
+      "bed2"
+    ],
+    "bath": [
+      "landing"
+    ],
+    "store": [
+      "landing"
+    ],
+    "bed1": [
+      "landing"
+    ],
+    "bed2": [
+      "landing"
+    ]
+  }
+}

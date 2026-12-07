@@ -1,0 +1,116 @@
+plan "Two-Storey Terraced House (90 m²)" {
+  units mm
+  grid 50
+  north up
+  site { street north  hemisphere north }
+  paper A4 portrait
+  scale 1:50
+  dims auto all
+  schedule rooms
+  legend
+  axes { x at 0, 2400, 3400, 4600, 6000  y at 0, 2500, 2800, 4000, 8000 }
+
+  let TOTAL_W = 6000
+  let TOTAL_H = 8000
+
+  component sleep_bay(bed_w) {
+    furniture id=wardrobe wardrobe at (0, 0) size 1400x600
+    furniture id=nightstand nightstand at (0, 1000) size 450x450 rotate 270
+    furniture id=bed bed at (0, 1550) size 2000 x bed_w rotate 270
+  }
+
+  level 0 "Ground Floor" height 2700 {
+    zone service_ground "Ground Circulation & Service" {
+      room id=hall at (0, 0) size 3400x4000 label "Entrance Hall" uses hall
+      room id=wc at (3400, 2500) size 2600x1500 label "Cloakroom WC" uses wc
+    }
+    zone day_living "Day & Social" {
+      room id=kitchen at (3400, 0) size 2600x2500 label "Kitchen" uses kitchen
+      room id=living at (0, 4000) size TOTAL_W x 4000 label "Living / Dining" uses living
+    }
+
+    walls from rooms exterior 200 partition 100
+
+    stair id=main_stair dir up width 900 {
+      flight at (150, 1100) size 900x1700
+      landing at (150, 150) size 1950x950
+      flight at (1200, 1100) size 900x1700
+    }
+
+    outdoor id=patio patio at (0, 8100) size TOTAL_W x 2600 label "Rear Patio"
+
+    door id=d_front on hall.top at 2750 from start width 900 swing into hall
+    door id=d_kitchen between hall and kitchen at 1000 from start width 850 swing into kitchen
+    door id=d_wc between hall and wc at 750 from start width 800 swing into wc
+    door id=d_living between hall and living at 2700 from start width 900 swing into living
+    door id=d_patio glazed_sliding on living.bottom at 3900 from start width 2400 slide right open 0.5
+    window id=w_kitchen casement on kitchen.top width 1400 hinge left
+    window id=w_living casement on living.bottom at 1300 from start width 1500 hinge left
+
+    # Hallway storage
+    furniture id=hall_coats shoe_cabinet against hall.right offset 2150 size 800x300 in hall
+
+    # Kitchen run (south + east walls, clear of north window & west door)
+    furniture id=k_fridge fridge against kitchen.bottom offset 400 size 600x600 in kitchen
+    furniture id=k_sink kitchen_sink against kitchen.bottom offset 1100 size 800x600 in kitchen
+    furniture id=k_counter counter against kitchen.bottom offset 1700 size 400x600 in kitchen
+    furniture id=k_stove stove against kitchen.bottom offset 2200 size 600x600 in kitchen
+    furniture id=k_washer washer against kitchen.right offset 1200 size 600x600 in kitchen
+
+    # Ground Cloakroom WC
+    furniture id=wc_pan wc against wc.top offset 1400 size 400x700 in wc
+    furniture id=wc_basin basin against wc.right offset 500 size 450x400 in wc
+
+    # Living & Dining
+    furniture id=living_tv tv_unit against living.left offset 1800 size 1600x450 in living
+    furniture id=living_table coffee_table at (800, 5500) size 500x1000 in living
+    furniture id=living_sofa sofa at (1400, 5000) size 900x2000 facing living_tv in living
+    furniture id=dining dining_table at (3900, 5300) size 1600x900 in living
+
+    keep min clear living 3600
+  }
+
+  level 1 "First Floor" height 2700 {
+    zone upper_service "Landing & Bath" {
+      room id=landing polygon (0, 0) (2400, 0) (2400, 2800) (6000, 2800) (6000, 4000) (0, 4000) label "Landing" uses hall
+      room id=bath at (2400, 0) size 2200x2800 label "Family Bathroom" uses bath
+      room id=store at (4600, 0) size 1400x2800 label "Storage" uses storage
+    }
+    zone sleeping "Sleeping Quarters" {
+      room id=bed1 at (0, 4000) size 3200x4000 label "Bedroom 1" uses bedroom
+      room id=bed2 at (3200, 4000) size 2800x4000 label "Bedroom 2" uses bedroom
+    }
+
+    walls from rooms exterior 200 partition 100
+
+    stair id=main_stair dir down width 900 {
+      flight at (150, 1100) size 900x1700
+      landing at (150, 150) size 1950x950
+      flight at (1200, 1100) size 900x1700
+    }
+    void id=stairwell at (150, 150) size 1950x2650 rail top left right
+
+    door id=d_bath pocket between landing and bath at 550 from bath.left width 800 slide right
+    door id=d_store between landing and store at 700 from start width 800 swing into store
+    door id=d_bed1 between landing and bed1 at 2400 from start width 850 swing into bed1
+    door id=d_bed2 between landing and bed2 at 700 from start width 850 swing into bed2
+    window id=w_bath casement on bath.top width 1000 hinge left
+    window id=w_bed1 casement on bed1.bottom width 1600 hinge left
+    window id=w_bed2 casement on bed2.bottom width 1400 hinge right
+
+    # Family Bathroom
+    furniture id=bath_tub bathtub against bath.left offset 1000 size 1700x700 in bath
+    furniture id=bath_wc wc against bath.right offset 1500 size 400x700 in bath
+    furniture id=bath_basin basin against bath.right offset 450 size 500x400 in bath
+
+    # Mirrored Bedroom Suites
+    place sleep_bay(1500) as suite1 at (100, 4050)
+    place sleep_bay(1000) as suite2 at (5900, 4050) mirror x
+
+    keep min clear bed1 2750
+    keep min clear bed2 2150
+  }
+
+  keep stacked main_stair on levels 0 1
+  title { project "Two-Storey Terraced…" }
+}
