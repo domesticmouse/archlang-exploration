@@ -1,0 +1,23 @@
+{
+  "$schema": "https://archlang.uk/intent.schema.json",
+  "rooms": 3,
+  "grossInternalAreaM2": {
+    "min": 31.5,
+    "max": 38.5,
+    "source": "about 35 m²"
+  },
+  "roomsInclude": [
+    {
+      "concept": "living-room",
+      "windows": {
+        "min": 1
+      }
+    },
+    {
+      "concept": "bathroom"
+    },
+    {
+      "concept": "hall"
+    }
+  ]
+}
