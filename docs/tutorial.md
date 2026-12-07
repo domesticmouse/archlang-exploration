@@ -26,7 +26,7 @@ flowchart LR
   B --> C["Session 2: Wayfinder Map #1\n& Research #2 (ece0154)"]
   C --> D["Session 3: CLI Verify #3"]
   D --> E["Session 4: Rubric #4\n(ca25561)"]
-  E --> F["Sessions 5–8: S1–S4\n(#5–#8, 31a8ce6–975a794)"]
+  E --> F["Sessions 5–8: S1–S4\n(#5–#8, 31a8ce6–975a794, c40471f)"]
   F --> G["Session 9: Verdict #9\n(1fec1df)"]
   G --> H["Session 10: Visual Showcase\n(f5512f2)"]
 ```
@@ -35,12 +35,12 @@ flowchart LR
 | --- | --- | --- | --- | --- |
 | **0. Seed** | Manual | — | Created `LICENSE`, ArchLang CLI instructions, and 35 m² studio brief in `README.md` | `bf1a400`, `aec6eaa`, `8053f89` |
 | **1. Tooling** | Session 1 (Setup) | — | `/find-skills` (`ChanMeng666/archlang`, `mattpocock/skills`, `rename-tab`), `/setup-matt-pocock-skills`, `/agy-customizations` | `e338e83`, `f9d7ef5`, *(later `1f45d00`)* |
-| **2. Map & Spec** | Session 2 + Research Subagent | [#1](https://github.com/domesticmouse/archlang-exploration/issues/1), [#2](https://github.com/domesticmouse/archlang-exploration/issues/2) | `/wayfinder I'd like to explore` → 6 scoping Q&As + `ArchLang Spec Researcher` subagent | `ece0154` |
+| **2. Map & Spec** | Session 2 + Research Subagent | [#1](https://github.com/domesticmouse/archlang-exploration/issues/1), [#2](https://github.com/domesticmouse/archlang-exploration/issues/2) | `/wayfinder I'd like to explore /archlang` → 6 scoping Q&As + `ArchLang Spec Researcher` subagent | `ece0154` |
 | **3. CLI Check** | Session 3 | [#3](https://github.com/domesticmouse/archlang-exploration/issues/3) | Global CLI install + offline sandbox verification (`--version` to `preview --review`) | *(no repo diff)* |
 | **4. Rubric** | Session 4 (`grilling`) | [#4](https://github.com/domesticmouse/archlang-exploration/issues/4) | 6 rubric Q&As → `docs/rubric.md`, S1–S4 ladder, tickets `#6`–`#9` | `ca25561` |
-| **5. Experiments** | Sessions 5–8 (`S1`–`S4`) | [#5](https://github.com/domesticmouse/archlang-exploration/issues/5)–[#8](https://github.com/domesticmouse/archlang-exploration/issues/8) | Staged CLI authoring, edits, 2-storey stress test, export sweep & MCP bake-off + HITL sign-off | `31a8ce6`, `cdc7ee3`, `975a794`, `c40471f` |
+| **5. Experiments** | Sessions 5–8 (`S1`–`S4`) | [#5](https://github.com/domesticmouse/archlang-exploration/issues/5)–[#8](https://github.com/domesticmouse/archlang-exploration/issues/8) | Staged CLI authoring, edits, 2-storey stress test, export sweep & MCP bake-off + HITL sign-off | `31a8ce6`, `cdc7ee3`, `975a794`, `c40471f` *(S3 committed after `#9`)* |
 | **6. Synthesis** | Session 9 (`grilling`) | [#9](https://github.com/domesticmouse/archlang-exploration/issues/9), [#1](https://github.com/domesticmouse/archlang-exploration/issues/1) | Locked `2 Green / 6 Amber / 0 Red` scorecard, adoption tiers, 6 DSL patterns → `docs/evaluation.md` | `1fec1df` |
-| **7. Showcase** | Session 10 + Browser Subagent | — | Built 7-chapter interactive showcase (`docs/showcase/`) from 9 `.arch` files + browser verification | `f5512f2` |
+| **7. Showcase** | Session 10 + Browser Subagent | — | Format choice (`ask_question` → self-contained HTML) + `modern-web-guidance` → 7-chapter showcase (`docs/showcase/`) + browser verification | `f5512f2` |
 
 ---
 
@@ -143,8 +143,10 @@ Choosing **Project only** created two files committed in `f9d7ef5`:
 With tooling in place, Session 2 kicked off the exploration using [wayfinder](../.agents/skills/wayfinder/SKILL.md):
 
 ```text
-/wayfinder I'd like to explore
+/wayfinder I'd like to explore /archlang
 ```
+
+> **Skill chaining on turn 1:** Invoking both `/wayfinder` and `/archlang` in the same opening prompt caused the agent to read both `wayfinder/SKILL.md` and `archlang/SKILL.md` on its very first turn before asking Q1, grounding the scoping questions in ArchLang's real workflow immediately.
 
 ### 3.1 Narrowing Scope in 6 Questions (Q1–Q6)
 
@@ -246,7 +248,7 @@ Fresh session: /wayfinder .../issues/1 (+ /rename-tab)
 - **Artifacts:** [`experiments/03-two-storey-townhouse/`](../experiments/03-two-storey-townhouse/notes.md) (`c40471f`)
 - **What ran:** Compact 2-storey, 2-bedroom terraced house (`9` rooms + `Rear Patio`, `90.48 m²` GIA) exercising `level 0` / `level 1`, a turning `stair` shaft (`14` risers at `192.857 mm`) + `void` + `keep stacked` (`residual_mm: 0`), structural `axes`, `component sleep_bay` + `place ... mirror x`, `site`, `suggest`, and `describe --facts stairs,clearances,quantities`.
 - **Auto-fix highlight:** `archlang fix` automatically resolved `W_FIXTURE_BACK_TO_ROOM ×2` inside the shared `component` in `1` pass (`passes: 1`), propagating cleanly across both mirrored bedroom instances.
-- **Human-in-the-loop check:** During visual sign-off, you asked *"Where are the stairs between levels?"* — prompting an explicit check of `preview.L0.png` and `preview.L1.png` (`UP` / `DN` in the north-west corner) before approving (`"Lgtm"`). A follow-up commit (`1f45d00`) also added `.gitignore` (`.DS_Store`) and committed the `rename-tab` skill.
+- **Human-in-the-loop check:** During visual sign-off, you asked *"Where are the stairs between levels?"* — prompting an explicit check of `preview.L0.png` and `preview.L1.png` (`UP` / `DN` in the north-west corner) before approving (`"Lgtm"`) and closing ticket `#7` ahead of S4 and `#9`. Later in Session 7 (right before Session 10), `"git commit"` committed the S3 experiment (`c40471f`), `"gitignore .DS_Store"` added `.gitignore`, and `1f45d00` committed the `rename-tab` skill and `skills-lock.json`.
 
 ### S4 — Export Fidelity Sweep & CLI-vs-MCP Bake-Off (`#8`)
 
@@ -292,13 +294,13 @@ Brief + intent.json
 
 ## Step 8: Build and Browser-Verify an Interactive Visual Showcase
 
-After closing Map `#1`, Session 10 turned the evaluation findings into an interactive artifact with a single prompt:
+After closing Map `#1`, Session 10 turned the evaluation findings into an interactive artifact starting from this prompt:
 
 ```text
 please create a visual showcase of ArchLang capabilities. Show code, with explanations, and teh generated floorplans.
 ```
 
-Instead of hand-drawing diagrams, Session 10 built a reproducible pipeline:
+Before writing code, the agent asked one clarifying `ask_question` (*"What format would you like the visual showcase delivered in?"*), and you chose the recommended **self-contained interactive HTML showcase page (`docs/showcase/index.html`)** with side-by-side code, explanations, embedded SVG floorplans, and theme/storey toggles. Session 10 also consulted `modern-web-guidance` for accessible `<dialog>` lightbox and dark-mode toggle patterns, then built a reproducible pipeline:
 1. Authored **9 real `.arch` files** across **7 capability chapters** in [docs/showcase/examples/](showcase/examples/):
    - `01-relational-flat.arch` & `01b-relational-flat-resized.arch` (relational graph & `impact` diff)
    - `02-openings-materials-renovation.arch` (doors, windows, materials, `demolish`/`new`, `takeoff`)
@@ -308,18 +310,19 @@ Instead of hand-drawing diagrams, Session 10 built a reproducible pipeline:
    - `06-themes-and-sheets.arch` (`blueprint` / `dark` / `warm` themes & title blocks)
    - `07a-flawed-draft.arch` & `07b-repaired-clean.arch` (`preview --review` diagnostic callout loop vs. clean plan)
 2. Wrote [docs/showcase/build.mjs](showcase/build.mjs), which runs `archlang` over those sources and emits a single self-contained [docs/showcase/index.html](showcase/index.html) (`node docs/showcase/build.mjs`).
-3. Served the page over a temporary local HTTP server and delegated a **browser subagent** to inspect the rendered page, title, network requests, and screenshots before committing and pushing (`git commit && git push` → `f5512f2`).
+3. Served the page over a temporary local HTTP server and delegated a **browser subagent** to verify all 7 chapters, dark/light theme toggles, the fullscreen `<dialog>` lightbox zoom, network requests, and screenshots before `git commit && git push` (`f5512f2`).
 
 ---
 
 ## Step 9: Reusable Playbook for Your Next Exploration
 
-### 5 Agentic Workflow Habits Worth Reusing
+### 6 Agentic Workflow Habits Worth Reusing
 1. **Seed a concrete brief in `README.md` first** — gives scoping sessions an immediate, falsifiable target.
 2. **Check skills, workspace MCP plugins, and `AGENTS.md` into Git** — ensures every fresh session starts with identical tools and issue-tracker rules.
 3. **Run `/wayfinder` with one ticket per fresh session** — prevents context rot while keeping state in GitHub Issues and repo files (`docs/rubric.md`, `experiments/*/notes.md`).
 4. **Separate research, rubric grilling, and execution** — lock hard gates and scenarios before running experiments so results aren't rationalized after the fact.
 5. **Enforce human visual sign-off before committing/closing** — rendered outputs expose layout and legibility defects that passing linters miss.
+6. **Chain `/skill` triggers on turn 1** — invoking `/wayfinder` alongside `/archlang` loads both workflow and domain rules before scoping even starts.
 
 ### 5 ArchLang Takeaways
 1. **Use the local CLI, not hosted MCP, for real authoring** — zero upfront schema tax, `--stage`/`--select` context economy, `impact --lock`, full `fix`, and offline `pdf`/`dxf`/`png`/`preview --review`.
