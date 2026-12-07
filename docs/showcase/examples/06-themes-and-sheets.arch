@@ -1,0 +1,60 @@
+plan "Courtyard Cottage" {
+  units mm
+  grid 50
+  north up
+  paper A2 landscape
+  scale 1:50
+  dims auto all
+  schedule rooms
+  schedule openings
+  legend all
+  section A (4300, -1400)->(4300, 8800) look east
+
+  room id=bed1 at (0, 0) size 2800x3200 label "Bedroom 1" uses bedroom floor timber
+  room id=hall polygon (2800, 0) (4200, 0) (4200, 2000) (5800, 2000) (5800, 3200) (2800, 3200) label "Hall" uses hall floor stone
+  room id=bath at (4200, 0) size 1600x2000 label "Bath" uses bath floor tile
+  room id=bed2 at (5800, 0) size 2800x3200 label "Bedroom 2" uses bedroom floor timber
+  room id=living below bed1 size 4800x3400 label "Living / Dining" uses living floor timber
+  room id=kitchen right-of living size 3800x3400 label "Kitchen" uses kitchen floor tile
+
+  walls from rooms exterior 200 partition 100 {
+    open between living and kitchen width 2200
+    open between living and hall width 1400
+  }
+
+  outdoor id=deck deck at (1200, 6700) size 5400x1700 label "South Timber Deck"
+
+  door id=d_front on hall.top at center width 900 swing into hall
+  door id=d_deck glazed_sliding on living.bottom at center width 2000 slide right open 0.5
+  door id=d_bed1 between hall and bed1 at 650 from bed1.bottom width 850 swing into bed1
+  door id=d_bath between hall and bath at 550 from bath.left width 800 swing into hall
+  door id=d_bed2 between hall and bed2 at 600 from bed2.bottom width 850 swing into bed2
+
+  window id=w_liv casement on living.bottom at 750 from start width 900 hinge left
+  window id=w_kit casement on kitchen.bottom at center width 1600 hinge left
+  window id=w_bed1 casement on bed1.top at center width 1400 hinge left
+  window id=w_bed2 casement on bed2.top at center width 1400 hinge right
+  window id=w_bath tilt_turn on bath.top at center width 700 hinge left
+
+  # Kitchen run along east wall
+  furniture id=k_fridge fridge against kitchen.right offset 500 size 600x600 in kitchen
+  furniture id=k_sink kitchen_sink against kitchen.right offset 1300 size 800x600 in kitchen
+  furniture id=k_counter counter against kitchen.right offset 2000 size 600x600 in kitchen
+  furniture id=k_stove stove against kitchen.right offset 2700 size 600x600 in kitchen
+
+  # Living & Dining (top-left coordinates, clear of openings)
+  furniture id=liv_table dining_table at (3350, 4800) size 1100x800 in living
+  furniture id=liv_sofa sofa at (550, 4300) size 850x1700 rotate 90 in living
+
+  # Bath fixtures (clear of door and >= 400 mm WC side clearance)
+  furniture id=b_shower shower in bath anchor top-right flush size 800x800
+  furniture id=b_wc wc against bath.left offset 800 size 400x700 in bath
+  furniture id=b_basin basin against bath.bottom offset 1250 size 500x400 in bath
+
+  # Bedrooms
+  furniture id=bed1_bed bed in bed1 anchor top-left flush size 1400x1950
+  furniture id=bed2_bed bed in bed2 anchor top-right flush size 1400x1950
+
+  notes "All dimensions in mm. Rendered across 6 built-in ArchLang themes."
+  title { project "Courtyard Cottage" drawn_by "ArchLang CLI" date "2026-12" number "A-201" revision "C" }
+}

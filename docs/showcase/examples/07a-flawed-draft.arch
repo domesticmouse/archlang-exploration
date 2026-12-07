@@ -1,0 +1,34 @@
+plan "Flawed Draft (Before Fix & Repair)" {
+  units mm
+  grid 50
+  north up
+  paper A3 landscape
+  scale 1:50
+  dims auto all
+
+  room id=bath at (0, 0) size 2200x2400 label "Bathroom" uses bath
+  room id=hall below bath size 2200x2400 label "Foyer"
+  room id=living right-of bath size 4400x4800 label "Living / Sleeping" uses living
+
+  walls from rooms exterior 200 partition 100
+
+  # Fault 1: off-wall entrance door (y=5150 instead of y=4800) -> W_DOOR_OFF_WALL (machine-fixable)
+  door id=d_front at (1100, 5150) width 900 wall exterior swing in
+  door id=d_bath between hall and bath at center width 800 swing into bath
+  door id=d_living between hall and living at center width 900 swing into living
+
+  window id=w_liv_s on living.bottom width 1600
+  window id=w_bath on bath.left width 800
+
+  furniture id=b_shower shower in bath anchor top-right flush size 900x900
+  furniture id=b_wc wc against bath.top offset 550 size 400x700 in bath
+  furniture id=b_basin basin against bath.right offset 1650 size 450x400 in bath
+
+  # Fault 2: bed overlaps east exterior wall -> W_FURNITURE_WALL_COLLISION
+  furniture id=liv_bed bed at (5400, 1200) size 1300x1900 in living
+  furniture id=liv_sofa sofa at (3400, 1400) size 1800x900 in living
+
+  # Fault 3: hard invariant violated (living clear width is 4250 < 4600) -> W_KEEP_VIOLATED
+  keep min clear living 4600
+  title { project "Agent QA Loop — Before" }
+}

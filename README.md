@@ -3,6 +3,7 @@ Exploring https://archlang.uk/
 
 ## Evaluation
 
+- [docs/showcase/index.html](docs/showcase/index.html) — interactive visual showcase of ArchLang capabilities (`.arch` code, explanations, live SVG/PNG floorplans, themes, multi-storey views, and QA loop; rebuild with `node docs/showcase/build.mjs`)
 - [docs/evaluation.md](docs/evaluation.md) — final practitioner & agent-DSL verdict (`2 Green`, `6 Amber`, `0 Red`; CLI-first schematic authoring ready with mandatory PNG review)
 - [docs/rubric.md](docs/rubric.md) — 8-dimension rubric, hard gates, and S1–S4 scenario ladder
 - [docs/research/archlang-spec-and-surface.md](docs/research/archlang-spec-and-surface.md) — `v1.71.1` spec & CLI-vs-MCP surface audit

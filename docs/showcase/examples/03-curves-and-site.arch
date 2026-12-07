@@ -1,0 +1,66 @@
+plan "Curved Gallery & Site Plan" {
+  units mm
+  grid 50
+  north up
+  site {
+    street south
+    hemisphere north
+    boundary (-2000, -2000) (14800, -2000) (14800, 10800) (-2000, 10800)
+  }
+  paper A2 landscape
+  scale 1:100
+  schedule rooms
+  legend
+  notes "Curved masonry bay (R=3200) and circular conservatory (phi 4200)." "Site boundary, picket fence, and outdoor water/lawn/deck zones."
+
+  # Main pavilion with sweeping curved east wall
+  wall id=w_shell exterior thickness 250 material brick {
+    (0, 0) (6000, 0) arc (6000, 6000) radius 3200 cw (0, 6000) close
+  }
+  # Interior L-partition for washroom (no overlap with w_shell)
+  wall id=w_wc partition thickness 100 material tile {
+    (2400, 0) (2400, 2200) (0, 2200)
+  }
+  # Separate circular conservatory pavilion (R=2100, centered at 10800, 3000)
+  wall id=w_rotunda exterior thickness 200 material brick {
+    (8700, 3000) arc (12900, 3000) radius 2100 cw arc (8700, 3000) radius 2100 cw close
+  }
+
+  room id=wc at (0, 0) size 2400x2200 label "Washroom" uses wc floor tile
+  room id=gallery polygon (2400, 0) (6000, 0) arc (6000, 6000) radius 3200 cw (0, 6000) (0, 2200) (2400, 2200) label "Curved Gallery" uses living floor timber
+  room id=rotunda circle at (10800, 3000) radius 2100 label "Conservatory" at (10800, 3800) uses living floor stone
+
+  # Clean explicit overall dimensions + parametric radius/diameter callouts
+  dim (6000, 0)->(0, 0) offset 700
+  dim (0, 0)->(0, 6000) offset 700
+  dim (0, 6000)->(6000, 6000) offset 700
+  dim radius w_shell segment 1
+  dim diameter rotunda
+
+  # Openings: main entrance, washroom door, and conservatory south-west entry
+  door id=d_entry on w_shell at 15600 width 1000 swing into gallery
+  door id=d_wc on w_wc at 1100 width 800 swing into wc
+  door id=d_rotunda on w_rotunda at 11500 width 950 swing inward
+
+  # Windows on south facades and curved bay
+  window id=w_gal_s casement on w_shell at 17200 width 1400 hinge left
+  window id=w_bay fixed on w_shell at 9500 width 1400
+  window id=w_wc_n casement on w_shell at 1200 width 800 hinge left
+  window id=w_rot_s fixed on w_rotunda at 9900 width 1200
+
+  # Washroom, Gallery & Conservatory fixtures (top-left coordinates)
+  furniture id=wc_pan wc at (650, 125) size 400x700 in wc
+  furniture id=wc_basin basin at (125, 1100) size 400x500 rotate 270 in wc
+  furniture id=gal_sofa sofa at (3200, 2300) size 1800x900 rotate 90 in gallery
+  furniture id=rot_bench loveseat at (11350, 1950) size 700x1200 rotate 90 in rotunda
+
+  # Roof overhang polygon + outdoor landscape surfaces
+  roof polygon (-450, -450) (8550, -450) (8550, 6450) (-450, 6450)
+  outdoor id=deck deck at (0, 6350) size 12400x1900 label "Connecting Timber Deck"
+  outdoor id=pond water at (9200, 8600) size 4400x1600 label "Reflecting Pool"
+  outdoor id=lawn lawn at (-1200, 8600) size 9800x1600 label "South Lawn"
+  outdoor id=planter planting at (-1500, 600) size 1100x5200 label "Planting Bed"
+  fence picket { (-2000, -2000) (14800, -2000) (14800, 10800) (-2000, 10800) close }
+
+  title { project "Curved Gallery & Site" number "A-103" }
+}

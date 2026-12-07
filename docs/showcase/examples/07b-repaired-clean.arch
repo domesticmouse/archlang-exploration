@@ -1,0 +1,36 @@
+plan "Repaired Plan (After Fix & Repair)" {
+  units mm
+  grid 50
+  north up
+  paper A3 landscape
+  scale 1:50
+  dims auto all
+  schedule rooms
+  legend
+
+  room id=bath at (0, 0) size 2200x2400 label "Bathroom" uses bath
+  room id=hall below bath size 2200x2400 label "Hall" uses hall
+  room id=living right-of bath size 4800x4800 label "Living / Sleeping" uses living
+
+  walls from rooms exterior 200 partition 100
+
+  # Fixed: hosted on hall.bottom
+  door id=d_front on hall.bottom at center width 900 swing into hall
+  door id=d_bath between hall and bath at center width 800 swing into bath
+  door id=d_living between hall and living at center width 900 swing into living
+
+  window id=w_liv_s on living.bottom width 1600
+  window id=w_bath on bath.left width 800
+
+  furniture id=b_shower shower in bath anchor top-right flush size 900x900
+  furniture id=b_wc wc against bath.top offset 550 size 400x700 in bath
+  furniture id=b_basin basin against bath.right offset 1650 size 450x400 in bath
+
+  # Repaired: flush inside living room clear of exterior wall & window
+  furniture id=liv_bed bed in living anchor top-right flush size 1300x1900
+  furniture id=liv_sofa sofa at (3600, 1400) size 1800x900 in living
+
+  # Satisfied: living clear width is 4650 >= 4600
+  keep min clear living 4600
+  title { project "Agent QA Loop — Clean" }
+}

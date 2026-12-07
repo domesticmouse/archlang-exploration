@@ -1,0 +1,63 @@
+plan "Openings, Materials & Renovation" {
+  units mm
+  grid 50
+  north up
+  paper A3 landscape
+  scale 1:100
+  dims auto all
+  schedule rooms
+  schedule openings
+  legend all
+
+  room id=living at (0, 0) size 5600x4800 label "Living Studio" uses living floor timber
+  room id=kitchen right-of living size 4000x4800 label "Kitchen" uses kitchen floor tile
+  room id=garage below living size 5600x3200 label "Garage" uses garage floor concrete
+  room id=hall right-of garage size 1600x3200 label "Hall" uses hall floor stone
+  room id=bath right-of hall size 2400x3200 label "Bathroom" uses bath floor tile
+
+  # Heterogeneous wall materials + renovation statuses
+  wall id=w_ext exterior thickness 250 material brick around [living kitchen bath hall garage]
+  wall id=w_lk partition thickness 100 material concrete between living and kitchen
+  wall id=w_lg partition thickness 150 material insulation between living and garage
+  wall id=w_kh partition thickness 100 material poche between kitchen and hall
+  wall id=w_kb partition thickness 100 material concrete between kitchen and bath
+  wall id=w_gh partition thickness 150 material insulation between garage and hall
+  wall id=w_hb partition thickness 100 material tile between hall and bath
+  wall id=w_old partition thickness 100 status demolish { (2400, 350) (2400, 2100) }
+  wall id=w_new partition thickness 100 status new { (2400, 2700) (2400, 4450) }
+
+  # Door catalogue: double, pocket, bifold, barn, hinged, glazed_sliding, garage
+  door id=d_front double on living.top at 1200 from start width 1500 swing inward
+  door id=d_lk pocket on w_lk at 2000 width 900 slide right open 0.5
+  door id=d_lg hinged on w_lg at 1200 width 900 swing into living
+  door id=d_kh bifold on w_kh at 800 width 1100 swing in slide left open 0.6
+  door id=d_hb barn on w_hb at 1300 width 850 swing out slide right open 0.5
+  door id=d_terrace glazed_sliding on kitchen.right at center width 2200 slide right open 0.5
+  door id=d_gar garage on garage.left at center width 2600
+
+  # Window catalogue: casement, sliding, tilt_turn, fixed
+  window id=w_liv casement on living.left at center width 1500 hinge left
+  window id=w_liv_fixed fixed on living.top at 4100 from start width 1200
+  window id=w_kit sliding on kitchen.top at center width 1600
+  window id=w_bath tilt_turn on bath.right at center width 900 hinge right
+
+  # Kitchen fixtures along north-west & south-east, leaving >= 950 mm clear before d_terrace
+  furniture id=k_fridge fridge against kitchen.top offset 450 size 600x600 in kitchen
+  furniture id=k_counter counter against kitchen.top offset 1050 size 600x600 in kitchen
+  furniture id=k_sink kitchen_sink against kitchen.top offset 3000 size 800x600 in kitchen
+  furniture id=k_stove stove against kitchen.bottom offset 3200 size 600x600 in kitchen
+  furniture id=dining dining_table at (7100, 2400) size 1300x900 in kitchen
+
+  # Bathroom fixtures
+  furniture id=bath_shower shower in bath anchor bottom-right flush size 900x900
+  furniture id=bath_wc wc against bath.top offset 700 size 400x700 in bath
+  furniture id=bath_basin basin against bath.bottom offset 600 size 500x400 in bath
+
+  # Living & Garage furniture
+  furniture id=liv_table coffee_table at (1300, 2700) size 1000x600 in living
+  furniture id=liv_sofa sofa at (1200, 1700) size 1800x900 facing liv_table in living
+  furniture id=gar_bench counter against garage.top offset 4200 size 1800x600 in garage
+
+  notes "Door kinds: double, pocket, hinged, bifold, barn, glazed_sliding, garage." "Walls: brick, concrete, insulation, tile, poche + demolish/new phases."
+  title { project "Openings & Materials" number "A-102" revision "B" }
+}
