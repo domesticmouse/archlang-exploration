@@ -1,0 +1,442 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="297mm" height="420mm" viewBox="-4831.25 -4685 14850 21000" font-family="Helvetica, Arial, sans-serif">
+<defs><pattern id="poche" patternUnits="userSpaceOnUse" width="60" height="60" patternTransform="rotate(45)"><rect width="60" height="60" fill="#e9e4db"/><line x1="0" y1="0" x2="0" y2="60" stroke="#b9b1a4" stroke-width="6.3"/></pattern></defs>
+<rect x="-4831.25" y="-4685" width="14850" height="21000" fill="#ffffff"/>
+<g id="A-FLOR" inkscape:groupmode="layer" inkscape:label="A-FLOR">
+<polygon points="0,0 2400,0 2400,2800 6000,2800 6000,4000 0,4000" fill="#fbfaf7"/>
+<polygon points="2400,0 4600,0 4600,2800 2400,2800" fill="#fbfaf7"/>
+<polygon points="4600,0 6000,0 6000,2800 4600,2800" fill="#fbfaf7"/>
+<polygon points="0,4000 3200,4000 3200,8000 0,8000" fill="#fbfaf7"/>
+<polygon points="3200,4000 6000,4000 6000,8000 3200,8000" fill="#fbfaf7"/>
+</g>
+<g id="A-GRID" inkscape:groupmode="layer" inkscape:label="A-GRID">
+<line x1="0" y1="-250" x2="0" y2="9187.5" stroke="#0E5484" stroke-width="9" stroke-dasharray="108 27 27 27"/>
+<circle cx="0" cy="9300" r="112.5" fill="none" stroke="#0E5484" stroke-width="9"/>
+<text x="0" y="9300" font-size="112.5" fill="#0E5484" text-anchor="middle" dominant-baseline="central">1</text>
+<line x1="2400" y1="-250" x2="2400" y2="9187.5" stroke="#0E5484" stroke-width="9" stroke-dasharray="108 27 27 27"/>
+<circle cx="2400" cy="9300" r="112.5" fill="none" stroke="#0E5484" stroke-width="9"/>
+<text x="2400" y="9300" font-size="112.5" fill="#0E5484" text-anchor="middle" dominant-baseline="central">2</text>
+<line x1="3400" y1="-250" x2="3400" y2="9187.5" stroke="#0E5484" stroke-width="9" stroke-dasharray="108 27 27 27"/>
+<circle cx="3400" cy="9300" r="112.5" fill="none" stroke="#0E5484" stroke-width="9"/>
+<text x="3400" y="9300" font-size="112.5" fill="#0E5484" text-anchor="middle" dominant-baseline="central">3</text>
+<line x1="4600" y1="-250" x2="4600" y2="9187.5" stroke="#0E5484" stroke-width="9" stroke-dasharray="108 27 27 27"/>
+<circle cx="4600" cy="9300" r="112.5" fill="none" stroke="#0E5484" stroke-width="9"/>
+<text x="4600" y="9300" font-size="112.5" fill="#0E5484" text-anchor="middle" dominant-baseline="central">4</text>
+<line x1="6000" y1="-250" x2="6000" y2="9187.5" stroke="#0E5484" stroke-width="9" stroke-dasharray="108 27 27 27"/>
+<circle cx="6000" cy="9300" r="112.5" fill="none" stroke="#0E5484" stroke-width="9"/>
+<text x="6000" y="9300" font-size="112.5" fill="#0E5484" text-anchor="middle" dominant-baseline="central">5</text>
+<line x1="6250" y1="8000" x2="-1187.5" y2="8000" stroke="#0E5484" stroke-width="9" stroke-dasharray="108 27 27 27"/>
+<circle cx="-1300" cy="8000" r="112.5" fill="none" stroke="#0E5484" stroke-width="9"/>
+<text x="-1300" y="8000" font-size="112.5" fill="#0E5484" text-anchor="middle" dominant-baseline="central">A</text>
+<line x1="6250" y1="4000" x2="-1187.5" y2="4000" stroke="#0E5484" stroke-width="9" stroke-dasharray="108 27 27 27"/>
+<circle cx="-1300" cy="4000" r="112.5" fill="none" stroke="#0E5484" stroke-width="9"/>
+<text x="-1300" y="4000" font-size="112.5" fill="#0E5484" text-anchor="middle" dominant-baseline="central">B</text>
+<line x1="6250" y1="2800" x2="-1187.5" y2="2800" stroke="#0E5484" stroke-width="9" stroke-dasharray="108 27 27 27"/>
+<circle cx="-1300" cy="2800" r="112.5" fill="none" stroke="#0E5484" stroke-width="9"/>
+<text x="-1300" y="2800" font-size="112.5" fill="#0E5484" text-anchor="middle" dominant-baseline="central">C</text>
+<line x1="6250" y1="2500" x2="-1187.5" y2="2500" stroke="#0E5484" stroke-width="9" stroke-dasharray="108 27 27 27"/>
+<circle cx="-1300" cy="2500" r="112.5" fill="none" stroke="#0E5484" stroke-width="9"/>
+<text x="-1300" y="2500" font-size="112.5" fill="#0E5484" text-anchor="middle" dominant-baseline="central">D</text>
+<line x1="6250" y1="0" x2="-1187.5" y2="0" stroke="#0E5484" stroke-width="9" stroke-dasharray="108 27 27 27"/>
+<circle cx="-1300" cy="0" r="112.5" fill="none" stroke="#0E5484" stroke-width="9"/>
+<text x="-1300" y="0" font-size="112.5" fill="#0E5484" text-anchor="middle" dominant-baseline="central">E</text>
+</g>
+<g id="A-FLOR-STRS" inkscape:groupmode="layer" inkscape:label="A-FLOR-STRS">
+<polygon points="150,1100 1050,1100 1050,2800 150,2800" fill="#f4f2ee" stroke="#6c6864" stroke-width="9"/>
+<line x1="1104" y1="1595.83" x2="96" y2="2020.83" stroke="#a8a29a" stroke-width="9"/>
+<line x1="1104" y1="1879.17" x2="96" y2="2304.17" stroke="#a8a29a" stroke-width="9"/>
+<line x1="1050" y1="1383.33" x2="150" y2="1383.33" stroke="#a8a29a" stroke-width="9"/>
+<line x1="1050" y1="2516.67" x2="150" y2="2516.67" stroke="#a8a29a" stroke-width="9"/>
+<polygon points="150,150 2100,150 2100,1100 150,1100" fill="#f4f2ee" stroke="#6c6864" stroke-width="9"/>
+<polygon points="1200,1100 2100,1100 2100,2800 1200,2800" fill="#f4f2ee" stroke="#6c6864" stroke-width="9"/>
+<line x1="1200" y1="2516.67" x2="2100" y2="2516.67" stroke="#a8a29a" stroke-width="9"/>
+<line x1="1200" y1="2233.33" x2="2100" y2="2233.33" stroke="#a8a29a" stroke-width="9"/>
+<line x1="1200" y1="1950" x2="2100" y2="1950" stroke="#a8a29a" stroke-width="9"/>
+<line x1="1200" y1="1666.67" x2="2100" y2="1666.67" stroke="#a8a29a" stroke-width="9"/>
+<line x1="1200" y1="1383.33" x2="2100" y2="1383.33" stroke="#a8a29a" stroke-width="9"/>
+<line x1="1650" y1="2460" x2="1650" y2="1100" stroke="#6c6864" stroke-width="9"/>
+<line x1="1650" y1="1100" x2="1650" y2="625" stroke="#6c6864" stroke-width="9"/>
+<line x1="1650" y1="625" x2="600" y2="625" stroke="#6c6864" stroke-width="9"/>
+<line x1="600" y1="625" x2="600" y2="1100" stroke="#6c6864" stroke-width="9"/>
+<line x1="600" y1="1100" x2="600" y2="2686.67" stroke="#6c6864" stroke-width="9"/>
+<line x1="600" y1="2686.67" x2="448.8" y2="2434.67" stroke="#6c6864" stroke-width="9"/>
+<line x1="600" y1="2686.67" x2="751.2" y2="2434.67" stroke="#6c6864" stroke-width="9"/>
+<text x="1650" y="2658.33" font-size="100" fill="#333333" text-anchor="middle" dominant-baseline="central">DN</text>
+</g>
+<g id="A-FLOR-OVHD" inkscape:groupmode="layer" inkscape:label="A-FLOR-OVHD">
+<polygon points="150,150 2100,150 2100,2800 150,2800" fill="none" stroke="#333333" stroke-width="9" stroke-dasharray="54 36"/>
+<line x1="150" y1="150" x2="2100" y2="2800" stroke="#333333" stroke-width="9" stroke-dasharray="54 36"/>
+<line x1="2100" y1="150" x2="150" y2="2800" stroke="#333333" stroke-width="9" stroke-dasharray="54 36"/>
+</g>
+<g id="A-FLOR-HRAL" inkscape:groupmode="layer" inkscape:label="A-FLOR-HRAL">
+<line x1="150" y1="150" x2="2100" y2="150" stroke="#333333" stroke-width="6.5"/>
+<line x1="204" y1="204" x2="2046" y2="204" stroke="#333333" stroke-width="6.5"/>
+<line x1="150" y1="150" x2="150" y2="204" stroke="#333333" stroke-width="6.5"/>
+<line x1="1125" y1="150" x2="1125" y2="204" stroke="#333333" stroke-width="6.5"/>
+<line x1="2100" y1="150" x2="2100" y2="204" stroke="#333333" stroke-width="6.5"/>
+<line x1="2100" y1="150" x2="2100" y2="2800" stroke="#333333" stroke-width="6.5"/>
+<line x1="2046" y1="204" x2="2046" y2="2800" stroke="#333333" stroke-width="6.5"/>
+<line x1="2100" y1="150" x2="2046" y2="150" stroke="#333333" stroke-width="6.5"/>
+<line x1="2100" y1="1475" x2="2046" y2="1475" stroke="#333333" stroke-width="6.5"/>
+<line x1="2100" y1="2800" x2="2046" y2="2800" stroke="#333333" stroke-width="6.5"/>
+<line x1="150" y1="2800" x2="150" y2="150" stroke="#333333" stroke-width="6.5"/>
+<line x1="204" y1="2800" x2="204" y2="204" stroke="#333333" stroke-width="6.5"/>
+<line x1="150" y1="2800" x2="204" y2="2800" stroke="#333333" stroke-width="6.5"/>
+<line x1="150" y1="1475" x2="204" y2="1475" stroke="#333333" stroke-width="6.5"/>
+<line x1="150" y1="150" x2="204" y2="150" stroke="#333333" stroke-width="6.5"/>
+</g>
+<g id="A-FURN" inkscape:groupmode="layer" inkscape:label="A-FURN">
+<path d="M 2450,1794 L 2450,206 A 56 56 0 0 1 2506,150 L 3094,150 A 56 56 0 0 1 3150,206 L 3150,1794 A 56 56 0 0 1 3094,1850 L 2506,1850 A 56 56 0 0 1 2450,1794 Z" fill="#f4f2ee" stroke="#6c6864" stroke-width="9"/>
+<path d="M 2513,1629.64 L 2513,454.08 A 241.08 241.08 0 0 1 2754.08,213 L 2845.92,213 A 241.08 241.08 0 0 1 3087,454.08 L 3087,1629.64 A 80.36 80.36 0 0 1 3006.64,1710 L 2593.36,1710 A 80.36 80.36 0 0 1 2513,1629.64 Z" fill="#ffffff" stroke="#6c6864" stroke-width="9"/>
+<circle cx="2716" cy="1780" r="24.5" fill="#a8a29a" stroke="#a8a29a" stroke-width="6.5"/>
+<circle cx="2884" cy="1780" r="24.5" fill="#a8a29a" stroke="#a8a29a" stroke-width="6.5"/>
+<circle cx="2800" cy="1605" r="31.5" fill="none" stroke="#a8a29a" stroke-width="6.5"/>
+<circle cx="2800" cy="1605" r="10.5" fill="#a8a29a" stroke="#a8a29a" stroke-width="6.5"/>
+<path d="M 4550,1353.52 L 4550,1646.48 A 23.52 23.52 0 0 1 4526.48,1670 L 4405.52,1670 A 23.52 23.52 0 0 1 4382,1646.48 L 4382,1353.52 A 23.52 23.52 0 0 1 4405.52,1330 L 4526.48,1330 A 23.52 23.52 0 0 1 4550,1353.52 Z" fill="#f4f2ee" stroke="#6c6864" stroke-width="9"/>
+<path d="M 3888.5,1500 A 121.51 121.51 0 0 1 3945.52,1397.02 A 373.97 373.97 0 0 1 4342.48,1397.02 A 121.51 121.51 0 0 1 4399.5,1500 A 121.51 121.51 0 0 1 4342.48,1602.98 A 373.97 373.97 0 0 1 3945.52,1602.98 A 121.51 121.51 0 0 1 3888.5,1500 Z" fill="#ffffff" stroke="#6c6864" stroke-width="9"/>
+<path d="M 3926.9,1500 A 91.53 91.53 0 0 1 3970.51,1422.01 A 294.71 294.71 0 0 1 4279.09,1422.01 A 91.53 91.53 0 0 1 4322.7,1500 A 91.53 91.53 0 0 1 4279.09,1577.99 A 294.71 294.71 0 0 1 3970.51,1577.99 A 91.53 91.53 0 0 1 3926.9,1500 Z" fill="#ffffff" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="4367.18" y1="1432" x2="4337.52" y2="1432" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="4367.18" y1="1568" x2="4337.52" y2="1568" stroke="#a8a29a" stroke-width="6.5"/>
+<circle cx="4466" cy="1500" r="16" fill="#a8a29a" stroke="#a8a29a" stroke-width="6.5"/>
+<path d="M 4550,224 L 4550,676 A 24 24 0 0 1 4526,700 L 4174,700 A 24 24 0 0 1 4150,676 L 4150,224 A 24 24 0 0 1 4174,200 L 4526,200 A 24 24 0 0 1 4550,224 Z" fill="#f4f2ee" stroke="#6c6864" stroke-width="9"/>
+<path d="M 4318,640 A 110.47 110.47 0 0 1 4228.17,593.83 A 247.11 247.11 0 0 1 4228.17,306.17 A 110.47 110.47 0 0 1 4318,260 A 110.47 110.47 0 0 1 4407.83,306.17 A 247.11 247.11 0 0 1 4407.83,593.83 A 110.47 110.47 0 0 1 4318,640 Z" fill="#ffffff" stroke="#6c6864" stroke-width="9"/>
+<path d="M 4318,612.8 A 85.28 85.28 0 0 1 4247.1,574.9 A 224.79 224.79 0 0 1 4247.1,325.1 A 85.28 85.28 0 0 1 4318,287.2 A 85.28 85.28 0 0 1 4388.9,325.1 A 224.79 224.79 0 0 1 4388.9,574.9 A 85.28 85.28 0 0 1 4318,612.8 Z" fill="#ffffff" stroke="#a8a29a" stroke-width="6.5"/>
+<circle cx="4504" cy="450" r="14" fill="#a8a29a" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="4504" y1="450" x2="4426" y2="450" stroke="#a8a29a" stroke-width="6.5"/>
+<circle cx="4304.4" cy="450" r="12" fill="#a8a29a" stroke="#a8a29a" stroke-width="6.5"/>
+<path d="M 106,4050 L 1494,4050 A 6 6 0 0 1 1500,4056 L 1500,4644 A 6 6 0 0 1 1494,4650 L 106,4650 A 6 6 0 0 1 100,4644 L 100,4056 A 6 6 0 0 1 106,4050 Z" fill="#f4f2ee" stroke="#6c6864" stroke-width="9"/>
+<line x1="100" y1="4626" x2="1500" y2="4626" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="566.67" y1="4050" x2="566.67" y2="4650" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="1033.33" y1="4050" x2="1033.33" y2="4650" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="128" y1="4350" x2="538.67" y2="4350" stroke="#a8a29a" stroke-width="6.5" stroke-dasharray="54 36"/>
+<line x1="196.44" y1="4175" x2="196.44" y2="4525" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="333.33" y1="4175" x2="333.33" y2="4525" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="470.22" y1="4175" x2="470.22" y2="4525" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="594.67" y1="4350" x2="1005.33" y2="4350" stroke="#a8a29a" stroke-width="6.5" stroke-dasharray="54 36"/>
+<line x1="663.11" y1="4175" x2="663.11" y2="4525" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="800" y1="4175" x2="800" y2="4525" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="936.89" y1="4175" x2="936.89" y2="4525" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="1061.33" y1="4350" x2="1472" y2="4350" stroke="#a8a29a" stroke-width="6.5" stroke-dasharray="54 36"/>
+<line x1="1129.78" y1="4175" x2="1129.78" y2="4525" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="1266.67" y1="4175" x2="1266.67" y2="4525" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="1403.56" y1="4175" x2="1403.56" y2="4525" stroke="#a8a29a" stroke-width="6.5"/>
+<path d="M 100,5491 L 100,5059 A 9 9 0 0 1 109,5050 L 541,5050 A 9 9 0 0 1 550,5059 L 550,5491 A 9 9 0 0 1 541,5500 L 109,5500 A 9 9 0 0 1 100,5491 Z" fill="#f4f2ee" stroke="#6c6864" stroke-width="9"/>
+<path d="M 131.5,5461.75 L 131.5,5088.25 A 6.75 6.75 0 0 1 138.25,5081.5 L 511.75,5081.5 A 6.75 6.75 0 0 1 518.5,5088.25 L 518.5,5461.75 A 6.75 6.75 0 0 1 511.75,5468.5 L 138.25,5468.5 A 6.75 6.75 0 0 1 131.5,5461.75 Z" fill="none" stroke="#a8a29a" stroke-width="6.5"/>
+<circle cx="253" cy="5275" r="90" fill="#ffffff" stroke="#a8a29a" stroke-width="6.5"/>
+<circle cx="253" cy="5275" r="40.5" fill="none" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="415" y1="5468.5" x2="415" y2="5081.5" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="482.5" y1="5338" x2="482.5" y2="5212" stroke="#a8a29a" stroke-width="6.5"/>
+<path d="M 100,7077.5 L 100,5622.5 A 22.5 22.5 0 0 1 122.5,5600 L 2077.5,5600 A 22.5 22.5 0 0 1 2100,5622.5 L 2100,7077.5 A 22.5 22.5 0 0 1 2077.5,7100 L 122.5,7100 A 22.5 22.5 0 0 1 100,7077.5 Z" fill="#f4f2ee" stroke="#6c6864" stroke-width="9"/>
+<path d="M 100,7077.5 L 100,5622.5 A 22.5 22.5 0 0 1 122.5,5600 L 190,5600 L 190,7100 L 122.5,7100 A 22.5 22.5 0 0 1 100,7077.5 Z" fill="#f4f2ee" stroke="#6c6864" stroke-width="9"/>
+<path d="M 250,6912 L 250,6498 A 108 108 0 0 1 358,6390 L 502,6390 A 108 108 0 0 1 610,6498 L 610,6912 A 108 108 0 0 1 502,7020 L 358,7020 A 108 108 0 0 1 250,6912 Z" fill="#ffffff" stroke="#a8a29a" stroke-width="6.5"/>
+<path d="M 250,6202 L 250,5788 A 108 108 0 0 1 358,5680 L 502,5680 A 108 108 0 0 1 610,5788 L 610,6202 A 108 108 0 0 1 502,6310 L 358,6310 A 108 108 0 0 1 250,6202 Z" fill="#ffffff" stroke="#a8a29a" stroke-width="6.5"/>
+<polygon points="700,7055 700,5645 1815,5645 2055,5885 2055,7055" fill="#f4f2ee" stroke="#a8a29a" stroke-width="6.5"/>
+<polygon points="700,7055 700,5645 900,5645 900,7055" fill="#ffffff" stroke="#a8a29a" stroke-width="6.5"/>
+<polygon points="1815,5645 2055,5885 1815,5885" fill="#ffffff" stroke="#a8a29a" stroke-width="6.5"/>
+<path d="M 4506,4050 L 5894,4050 A 6 6 0 0 1 5900,4056 L 5900,4644 A 6 6 0 0 1 5894,4650 L 4506,4650 A 6 6 0 0 1 4500,4644 L 4500,4056 A 6 6 0 0 1 4506,4050 Z" fill="#f4f2ee" stroke="#6c6864" stroke-width="9"/>
+<line x1="4500" y1="4626" x2="5900" y2="4626" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="4966.67" y1="4050" x2="4966.67" y2="4650" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="5433.33" y1="4050" x2="5433.33" y2="4650" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="4528" y1="4350" x2="4938.67" y2="4350" stroke="#a8a29a" stroke-width="6.5" stroke-dasharray="54 36"/>
+<line x1="4596.44" y1="4175" x2="4596.44" y2="4525" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="4733.33" y1="4175" x2="4733.33" y2="4525" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="4870.22" y1="4175" x2="4870.22" y2="4525" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="4994.67" y1="4350" x2="5405.33" y2="4350" stroke="#a8a29a" stroke-width="6.5" stroke-dasharray="54 36"/>
+<line x1="5063.11" y1="4175" x2="5063.11" y2="4525" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="5200" y1="4175" x2="5200" y2="4525" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="5336.89" y1="4175" x2="5336.89" y2="4525" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="5461.33" y1="4350" x2="5872" y2="4350" stroke="#a8a29a" stroke-width="6.5" stroke-dasharray="54 36"/>
+<line x1="5529.78" y1="4175" x2="5529.78" y2="4525" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="5666.67" y1="4175" x2="5666.67" y2="4525" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="5803.56" y1="4175" x2="5803.56" y2="4525" stroke="#a8a29a" stroke-width="6.5"/>
+<path d="M 5900,5059 L 5900,5491 A 9 9 0 0 1 5891,5500 L 5459,5500 A 9 9 0 0 1 5450,5491 L 5450,5059 A 9 9 0 0 1 5459,5050 L 5891,5050 A 9 9 0 0 1 5900,5059 Z" fill="#f4f2ee" stroke="#6c6864" stroke-width="9"/>
+<path d="M 5868.5,5088.25 L 5868.5,5461.75 A 6.75 6.75 0 0 1 5861.75,5468.5 L 5488.25,5468.5 A 6.75 6.75 0 0 1 5481.5,5461.75 L 5481.5,5088.25 A 6.75 6.75 0 0 1 5488.25,5081.5 L 5861.75,5081.5 A 6.75 6.75 0 0 1 5868.5,5088.25 Z" fill="none" stroke="#a8a29a" stroke-width="6.5"/>
+<circle cx="5747" cy="5275" r="90" fill="#ffffff" stroke="#a8a29a" stroke-width="6.5"/>
+<circle cx="5747" cy="5275" r="40.5" fill="none" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="5585" y1="5081.5" x2="5585" y2="5468.5" stroke="#a8a29a" stroke-width="6.5"/>
+<line x1="5517.5" y1="5212" x2="5517.5" y2="5338" stroke="#a8a29a" stroke-width="6.5"/>
+<path d="M 5900,6585 L 5900,5615 A 15 15 0 0 0 5885,5600 L 3915,5600 A 15 15 0 0 0 3900,5615 L 3900,6585 A 15 15 0 0 0 3915,6600 L 5885,6600 A 15 15 0 0 0 5900,6585 Z" fill="#f4f2ee" stroke="#6c6864" stroke-width="9"/>
+<path d="M 5900,6585 L 5900,5615 A 15 15 0 0 0 5885,5600 L 5810,5600 L 5810,6600 L 5885,6600 A 15 15 0 0 0 5900,6585 Z" fill="#f4f2ee" stroke="#6c6864" stroke-width="9"/>
+<path d="M 5750,6292 L 5750,5908 A 108 108 0 0 0 5642,5800 L 5498,5800 A 108 108 0 0 0 5390,5908 L 5390,6292 A 108 108 0 0 0 5498,6400 L 5642,6400 A 108 108 0 0 0 5750,6292 Z" fill="#ffffff" stroke="#a8a29a" stroke-width="6.5"/>
+<polygon points="5300,6570 5300,5630 4090,5630 3930,5790 3930,6570" fill="#f4f2ee" stroke="#a8a29a" stroke-width="6.5"/>
+<polygon points="5300,6570 5300,5630 5100,5630 5100,6570" fill="#ffffff" stroke="#a8a29a" stroke-width="6.5"/>
+<polygon points="4090,5630 3930,5790 4090,5790" fill="#ffffff" stroke="#a8a29a" stroke-width="6.5"/>
+</g>
+<g id="A-WALL" inkscape:groupmode="layer" inkscape:label="A-WALL">
+<path d="M -100,-100 L 3000,-100 L 3000,100 L 2450,100 L 2450,2750 L 2550,2750 L 2550,2850 L 2350,2850 L 2350,100 L 100,100 L 100,3950 L 1975,3950 L 1975,4050 L 100,4050 L 100,7900 L 800,7900 L 800,8100 L -100,8100 Z M 2400,7900 L 3150,7900 L 3150,4050 L 2825,4050 L 2825,3950 L 3475,3950 L 3475,4050 L 3250,4050 L 3250,7900 L 3900,7900 L 3900,8100 L 2400,8100 Z M 3350,2750 L 4550,2750 L 4550,100 L 4000,100 L 4000,-100 L 6100,-100 L 6100,8100 L 5300,8100 L 5300,7900 L 5900,7900 L 5900,4050 L 4325,4050 L 4325,3950 L 5900,3950 L 5900,2850 L 5700,2850 L 5700,2750 L 5900,2750 L 5900,100 L 4650,100 L 4650,2750 L 4900,2750 L 4900,2850 L 3350,2850 Z" fill="url(#poche)" fill-rule="nonzero"/>
+<path d="M -100,-100 L 3000,-100 L 3000,100 L 2450,100 L 2450,2750 L 2550,2750 L 2550,2850 L 2350,2850 L 2350,100 L 100,100 L 100,3950 L 1975,3950 L 1975,4050 L 100,4050 L 100,7900 L 800,7900 L 800,8100 L -100,8100 Z M 2400,7900 L 3150,7900 L 3150,4050 L 2825,4050 L 2825,3950 L 3475,3950 L 3475,4050 L 3250,4050 L 3250,7900 L 3900,7900 L 3900,8100 L 2400,8100 Z M 3350,2750 L 4550,2750 L 4550,100 L 4000,100 L 4000,-100 L 6100,-100 L 6100,8100 L 5300,8100 L 5300,7900 L 5900,7900 L 5900,4050 L 4325,4050 L 4325,3950 L 5900,3950 L 5900,2850 L 5700,2850 L 5700,2750 L 5900,2750 L 5900,100 L 4650,100 L 4650,2750 L 4900,2750 L 4900,2850 L 3350,2850 Z" fill="none" stroke="#1b1b1b" stroke-width="25" stroke-linejoin="miter" stroke-miterlimit="4"/>
+</g>
+<g id="A-DOOR" inkscape:groupmode="layer" inkscape:label="A-DOOR">
+<polygon points="2550,2850 3350,2850 3350,2750 2550,2750" fill="none"/>
+<line x1="3350" y1="2812.5" x2="4150" y2="2812.5" stroke="#555555" stroke-width="9" stroke-dasharray="54 36"/>
+<line x1="3350" y1="2787.5" x2="4150" y2="2787.5" stroke="#555555" stroke-width="9" stroke-dasharray="54 36"/>
+<polygon points="2955,2787.5 3745,2787.5 3745,2812.5 2955,2812.5" fill="#ffffff" stroke="#555555" stroke-width="11.7"/>
+<polygon points="4900,2850 5700,2850 5700,2750 4900,2750" fill="none"/>
+<polygon points="4900,2800 4900,2000 4940,2001 4940,2800" fill="#ffffff" stroke="#555555" stroke-width="11.7"/>
+<path d="M 4900,2000 A 800 800 0 0 1 5700,2800" fill="none" stroke="#555555" stroke-width="6.5"/>
+<polygon points="1975,4050 2825,4050 2825,3950 1975,3950" fill="none"/>
+<polygon points="1975,4000 1975,4850 2015,4849.06 2015,4000" fill="#ffffff" stroke="#555555" stroke-width="11.7"/>
+<path d="M 1975,4850 A 850 850 0 0 0 2825,4000" fill="none" stroke="#555555" stroke-width="6.5"/>
+<polygon points="3475,4050 4325,4050 4325,3950 3475,3950" fill="none"/>
+<polygon points="3475,4000 3475,4850 3515,4849.06 3515,4000" fill="#ffffff" stroke="#555555" stroke-width="11.7"/>
+<path d="M 3475,4850 A 850 850 0 0 0 4325,4000" fill="none" stroke="#555555" stroke-width="6.5"/>
+</g>
+<g id="A-GLAZ" inkscape:groupmode="layer" inkscape:label="A-GLAZ">
+<polygon points="3000,125 4000,125 4000,-125 3000,-125" fill="#ffffff"/>
+<line x1="3000" y1="100" x2="4000" y2="100" stroke="#1b1b1b" stroke-width="9"/>
+<line x1="3000" y1="-100" x2="4000" y2="-100" stroke="#1b1b1b" stroke-width="9"/>
+<line x1="3000" y1="25" x2="4000" y2="25" stroke="#3a6ea5" stroke-width="9"/>
+<line x1="3000" y1="-25" x2="4000" y2="-25" stroke="#3a6ea5" stroke-width="9"/>
+<polygon points="2960,-100 2960,-140 4040,-140 4040,-100" fill="none" stroke="#1b1b1b" stroke-width="9"/>
+<line x1="3000" y1="0" x2="3150" y2="75" stroke="#3a6ea5" stroke-width="6.5"/>
+<line x1="3000" y1="0" x2="3150" y2="-75" stroke="#3a6ea5" stroke-width="6.5"/>
+<polygon points="2400,7875 800,7875 800,8125 2400,8125" fill="#ffffff"/>
+<line x1="2400" y1="7900" x2="800" y2="7900" stroke="#1b1b1b" stroke-width="9"/>
+<line x1="2400" y1="8100" x2="800" y2="8100" stroke="#1b1b1b" stroke-width="9"/>
+<line x1="2400" y1="7975" x2="800" y2="7975" stroke="#3a6ea5" stroke-width="9"/>
+<line x1="2400" y1="8025" x2="800" y2="8025" stroke="#3a6ea5" stroke-width="9"/>
+<polygon points="2440,8100 2440,8140 760,8140 760,8100" fill="none" stroke="#1b1b1b" stroke-width="9"/>
+<line x1="2400" y1="8000" x2="2250" y2="7925" stroke="#3a6ea5" stroke-width="6.5"/>
+<line x1="2400" y1="8000" x2="2250" y2="8075" stroke="#3a6ea5" stroke-width="6.5"/>
+<polygon points="5300,7875 3900,7875 3900,8125 5300,8125" fill="#ffffff"/>
+<line x1="5300" y1="7900" x2="3900" y2="7900" stroke="#1b1b1b" stroke-width="9"/>
+<line x1="5300" y1="8100" x2="3900" y2="8100" stroke="#1b1b1b" stroke-width="9"/>
+<line x1="5300" y1="7975" x2="3900" y2="7975" stroke="#3a6ea5" stroke-width="9"/>
+<line x1="5300" y1="8025" x2="3900" y2="8025" stroke="#3a6ea5" stroke-width="9"/>
+<polygon points="5340,8100 5340,8140 3860,8140 3860,8100" fill="none" stroke="#1b1b1b" stroke-width="9"/>
+<line x1="3900" y1="8000" x2="4050" y2="7925" stroke="#3a6ea5" stroke-width="6.5"/>
+<line x1="3900" y1="8000" x2="4050" y2="8075" stroke="#3a6ea5" stroke-width="6.5"/>
+</g>
+<g id="A-ANNO-TEXT" inkscape:groupmode="layer" inkscape:label="A-ANNO-TEXT">
+<text x="2100" y="3165" font-size="175" fill="#222222" text-anchor="middle" dominant-baseline="central" font-weight="600">Landing</text>
+<text x="2100" y="3357.5" font-size="125" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">13.9 m²</text>
+<text x="3500" y="2205" font-size="175" fill="#222222" text-anchor="middle" dominant-baseline="central" font-weight="600">Family Bathroom</text>
+<text x="3500" y="2397.5" font-size="125" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">6.2 m²</text>
+<text x="5300" y="1365" font-size="175" fill="#222222" text-anchor="middle" dominant-baseline="central" font-weight="600">Storage</text>
+<text x="5300" y="1557.5" font-size="125" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">3.9 m²</text>
+<text x="1120" y="4765" font-size="175" fill="#222222" text-anchor="middle" dominant-baseline="central" font-weight="600">Bedroom 1</text>
+<text x="1120" y="4957.5" font-size="125" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">12.8 m²</text>
+<text x="4600" y="7165" font-size="175" fill="#222222" text-anchor="middle" dominant-baseline="central" font-weight="600">Bedroom 2</text>
+<text x="4600" y="7357.5" font-size="125" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">11.2 m²</text>
+</g>
+<g id="A-ANNO-DIMS" inkscape:groupmode="layer" inkscape:label="A-ANNO-DIMS">
+<line x1="-100" y1="8100" x2="-100" y2="8250" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="800" y1="8100" x2="800" y2="8250" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="-100" y1="8250" x2="800" y2="8250" stroke="#0E5484" stroke-width="9"/>
+<line x1="-57.57" y1="8292.43" x2="-142.43" y2="8207.57" stroke="#0E5484" stroke-width="9"/>
+<line x1="842.43" y1="8292.43" x2="757.57" y2="8207.57" stroke="#0E5484" stroke-width="9"/>
+<text x="350" y="8337.5" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(0 350 8337.5)">900</text>
+<line x1="800" y1="8100" x2="800" y2="8250" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="2400" y1="8100" x2="2400" y2="8250" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="800" y1="8250" x2="2400" y2="8250" stroke="#0E5484" stroke-width="9"/>
+<line x1="842.43" y1="8292.43" x2="757.57" y2="8207.57" stroke="#0E5484" stroke-width="9"/>
+<line x1="2442.43" y1="8292.43" x2="2357.57" y2="8207.57" stroke="#0E5484" stroke-width="9"/>
+<text x="1600" y="8337.5" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(0 1600 8337.5)">1600</text>
+<line x1="2400" y1="8100" x2="2400" y2="8250" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="3900" y1="8100" x2="3900" y2="8250" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="2400" y1="8250" x2="3900" y2="8250" stroke="#0E5484" stroke-width="9"/>
+<line x1="2442.43" y1="8292.43" x2="2357.57" y2="8207.57" stroke="#0E5484" stroke-width="9"/>
+<line x1="3942.43" y1="8292.43" x2="3857.57" y2="8207.57" stroke="#0E5484" stroke-width="9"/>
+<text x="3150" y="8337.5" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(0 3150 8337.5)">1500</text>
+<line x1="3900" y1="8100" x2="3900" y2="8250" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="5300" y1="8100" x2="5300" y2="8250" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="3900" y1="8250" x2="5300" y2="8250" stroke="#0E5484" stroke-width="9"/>
+<line x1="3942.43" y1="8292.43" x2="3857.57" y2="8207.57" stroke="#0E5484" stroke-width="9"/>
+<line x1="5342.43" y1="8292.43" x2="5257.57" y2="8207.57" stroke="#0E5484" stroke-width="9"/>
+<text x="4600" y="8337.5" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(0 4600 8337.5)">1400</text>
+<line x1="5300" y1="8100" x2="5300" y2="8250" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="6100" y1="8100" x2="6100" y2="8250" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="5300" y1="8250" x2="6100" y2="8250" stroke="#0E5484" stroke-width="9"/>
+<line x1="5342.43" y1="8292.43" x2="5257.57" y2="8207.57" stroke="#0E5484" stroke-width="9"/>
+<line x1="6142.43" y1="8292.43" x2="6057.57" y2="8207.57" stroke="#0E5484" stroke-width="9"/>
+<text x="5700" y="8337.5" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(0 5700 8337.5)">800</text>
+<line x1="0" y1="8100" x2="0" y2="8525" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="2400" y1="8100" x2="2400" y2="8525" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="0" y1="8525" x2="2400" y2="8525" stroke="#0E5484" stroke-width="9"/>
+<line x1="42.43" y1="8567.43" x2="-42.43" y2="8482.57" stroke="#0E5484" stroke-width="9"/>
+<line x1="2442.43" y1="8567.43" x2="2357.57" y2="8482.57" stroke="#0E5484" stroke-width="9"/>
+<text x="1200" y="8612.5" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(0 1200 8612.5)">2400</text>
+<line x1="2400" y1="8100" x2="2400" y2="8525" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="3400" y1="8100" x2="3400" y2="8525" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="2400" y1="8525" x2="3400" y2="8525" stroke="#0E5484" stroke-width="9"/>
+<line x1="2442.43" y1="8567.43" x2="2357.57" y2="8482.57" stroke="#0E5484" stroke-width="9"/>
+<line x1="3442.43" y1="8567.43" x2="3357.57" y2="8482.57" stroke="#0E5484" stroke-width="9"/>
+<text x="2900" y="8612.5" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(0 2900 8612.5)">1000</text>
+<line x1="3400" y1="8100" x2="3400" y2="8525" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="4600" y1="8100" x2="4600" y2="8525" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="3400" y1="8525" x2="4600" y2="8525" stroke="#0E5484" stroke-width="9"/>
+<line x1="3442.43" y1="8567.43" x2="3357.57" y2="8482.57" stroke="#0E5484" stroke-width="9"/>
+<line x1="4642.43" y1="8567.43" x2="4557.57" y2="8482.57" stroke="#0E5484" stroke-width="9"/>
+<text x="4000" y="8612.5" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(0 4000 8612.5)">1200</text>
+<line x1="4600" y1="8100" x2="4600" y2="8525" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="6000" y1="8100" x2="6000" y2="8525" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="4600" y1="8525" x2="6000" y2="8525" stroke="#0E5484" stroke-width="9"/>
+<line x1="4642.43" y1="8567.43" x2="4557.57" y2="8482.57" stroke="#0E5484" stroke-width="9"/>
+<line x1="6042.43" y1="8567.43" x2="5957.57" y2="8482.57" stroke="#0E5484" stroke-width="9"/>
+<text x="5300" y="8612.5" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(0 5300 8612.5)">1400</text>
+<line x1="-100" y1="8100" x2="-100" y2="8800" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="6100" y1="8100" x2="6100" y2="8800" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="-100" y1="8800" x2="6100" y2="8800" stroke="#0E5484" stroke-width="9"/>
+<line x1="-57.57" y1="8842.43" x2="-142.43" y2="8757.57" stroke="#0E5484" stroke-width="9"/>
+<line x1="6142.43" y1="8842.43" x2="6057.57" y2="8757.57" stroke="#0E5484" stroke-width="9"/>
+<text x="3000" y="8887.5" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(0 3000 8887.5)">6200</text>
+<line x1="-100" y1="0" x2="-525" y2="0" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="-100" y1="2500" x2="-525" y2="2500" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="-525" y1="0" x2="-525" y2="2500" stroke="#0E5484" stroke-width="9"/>
+<line x1="-567.43" y1="42.43" x2="-482.57" y2="-42.43" stroke="#0E5484" stroke-width="9"/>
+<line x1="-567.43" y1="2542.43" x2="-482.57" y2="2457.57" stroke="#0E5484" stroke-width="9"/>
+<text x="-612.5" y="1250" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(90 -612.5 1250)">2500</text>
+<line x1="-100" y1="2500" x2="-525" y2="2500" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="-100" y1="2800" x2="-525" y2="2800" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="-525" y1="2500" x2="-525" y2="2800" stroke="#0E5484" stroke-width="9"/>
+<line x1="-567.43" y1="2542.43" x2="-482.57" y2="2457.57" stroke="#0E5484" stroke-width="9"/>
+<line x1="-567.43" y1="2842.43" x2="-482.57" y2="2757.57" stroke="#0E5484" stroke-width="9"/>
+<text x="-612.5" y="2650" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(90 -612.5 2650)">300</text>
+<line x1="-100" y1="2800" x2="-525" y2="2800" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="-100" y1="4000" x2="-525" y2="4000" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="-525" y1="2800" x2="-525" y2="4000" stroke="#0E5484" stroke-width="9"/>
+<line x1="-567.43" y1="2842.43" x2="-482.57" y2="2757.57" stroke="#0E5484" stroke-width="9"/>
+<line x1="-567.43" y1="4042.43" x2="-482.57" y2="3957.57" stroke="#0E5484" stroke-width="9"/>
+<text x="-612.5" y="3400" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(90 -612.5 3400)">1200</text>
+<line x1="-100" y1="4000" x2="-525" y2="4000" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="-100" y1="8000" x2="-525" y2="8000" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="-525" y1="4000" x2="-525" y2="8000" stroke="#0E5484" stroke-width="9"/>
+<line x1="-567.43" y1="4042.43" x2="-482.57" y2="3957.57" stroke="#0E5484" stroke-width="9"/>
+<line x1="-567.43" y1="8042.43" x2="-482.57" y2="7957.57" stroke="#0E5484" stroke-width="9"/>
+<text x="-612.5" y="6000" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(90 -612.5 6000)">4000</text>
+<line x1="-100" y1="-100" x2="-800" y2="-100" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="-100" y1="8100" x2="-800" y2="8100" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="-800" y1="-100" x2="-800" y2="8100" stroke="#0E5484" stroke-width="9"/>
+<line x1="-842.43" y1="-57.57" x2="-757.57" y2="-142.43" stroke="#0E5484" stroke-width="9"/>
+<line x1="-842.43" y1="8142.43" x2="-757.57" y2="8057.57" stroke="#0E5484" stroke-width="9"/>
+<text x="-887.5" y="4000" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(90 -887.5 4000)">8200</text>
+<line x1="3000" y1="-100" x2="3000" y2="-250" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="-100" y1="-100" x2="-100" y2="-250" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="3000" y1="-250" x2="-100" y2="-250" stroke="#0E5484" stroke-width="9"/>
+<line x1="2957.57" y1="-292.43" x2="3042.43" y2="-207.57" stroke="#0E5484" stroke-width="9"/>
+<line x1="-142.43" y1="-292.43" x2="-57.57" y2="-207.57" stroke="#0E5484" stroke-width="9"/>
+<text x="1450" y="-337.5" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(0 1450 -337.5)">3100</text>
+<line x1="4000" y1="-100" x2="4000" y2="-250" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="3000" y1="-100" x2="3000" y2="-250" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="4000" y1="-250" x2="3000" y2="-250" stroke="#0E5484" stroke-width="9"/>
+<line x1="3957.57" y1="-292.43" x2="4042.43" y2="-207.57" stroke="#0E5484" stroke-width="9"/>
+<line x1="2957.57" y1="-292.43" x2="3042.43" y2="-207.57" stroke="#0E5484" stroke-width="9"/>
+<text x="3500" y="-337.5" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(0 3500 -337.5)">1000</text>
+<line x1="6100" y1="-100" x2="6100" y2="-250" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="4000" y1="-100" x2="4000" y2="-250" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="6100" y1="-250" x2="4000" y2="-250" stroke="#0E5484" stroke-width="9"/>
+<line x1="6057.57" y1="-292.43" x2="6142.43" y2="-207.57" stroke="#0E5484" stroke-width="9"/>
+<line x1="3957.57" y1="-292.43" x2="4042.43" y2="-207.57" stroke="#0E5484" stroke-width="9"/>
+<text x="5050" y="-337.5" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(0 5050 -337.5)">2100</text>
+<line x1="2400" y1="-100" x2="2400" y2="-525" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="0" y1="-100" x2="0" y2="-525" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="2400" y1="-525" x2="0" y2="-525" stroke="#0E5484" stroke-width="9"/>
+<line x1="2357.57" y1="-567.43" x2="2442.43" y2="-482.57" stroke="#0E5484" stroke-width="9"/>
+<line x1="-42.43" y1="-567.43" x2="42.43" y2="-482.57" stroke="#0E5484" stroke-width="9"/>
+<text x="1200" y="-612.5" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(0 1200 -612.5)">2400</text>
+<line x1="3400" y1="-100" x2="3400" y2="-525" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="2400" y1="-100" x2="2400" y2="-525" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="3400" y1="-525" x2="2400" y2="-525" stroke="#0E5484" stroke-width="9"/>
+<line x1="3357.57" y1="-567.43" x2="3442.43" y2="-482.57" stroke="#0E5484" stroke-width="9"/>
+<line x1="2357.57" y1="-567.43" x2="2442.43" y2="-482.57" stroke="#0E5484" stroke-width="9"/>
+<text x="2900" y="-612.5" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(0 2900 -612.5)">1000</text>
+<line x1="4600" y1="-100" x2="4600" y2="-525" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="3400" y1="-100" x2="3400" y2="-525" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="4600" y1="-525" x2="3400" y2="-525" stroke="#0E5484" stroke-width="9"/>
+<line x1="4557.57" y1="-567.43" x2="4642.43" y2="-482.57" stroke="#0E5484" stroke-width="9"/>
+<line x1="3357.57" y1="-567.43" x2="3442.43" y2="-482.57" stroke="#0E5484" stroke-width="9"/>
+<text x="4000" y="-612.5" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(0 4000 -612.5)">1200</text>
+<line x1="6000" y1="-100" x2="6000" y2="-525" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="4600" y1="-100" x2="4600" y2="-525" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="6000" y1="-525" x2="4600" y2="-525" stroke="#0E5484" stroke-width="9"/>
+<line x1="5957.57" y1="-567.43" x2="6042.43" y2="-482.57" stroke="#0E5484" stroke-width="9"/>
+<line x1="4557.57" y1="-567.43" x2="4642.43" y2="-482.57" stroke="#0E5484" stroke-width="9"/>
+<text x="5300" y="-612.5" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(0 5300 -612.5)">1400</text>
+<line x1="6100" y1="-100" x2="6100" y2="-800" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="-100" y1="-100" x2="-100" y2="-800" stroke="#0E5484" stroke-width="6.3"/>
+<line x1="6100" y1="-800" x2="-100" y2="-800" stroke="#0E5484" stroke-width="9"/>
+<line x1="6057.57" y1="-842.43" x2="6142.43" y2="-757.57" stroke="#0E5484" stroke-width="9"/>
+<line x1="-142.43" y1="-842.43" x2="-57.57" y2="-757.57" stroke="#0E5484" stroke-width="9"/>
+<text x="3000" y="-887.5" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(0 3000 -887.5)">6200</text>
+<line x1="3150" y1="5975" x2="3250" y2="5975" stroke="#0E5484" stroke-width="9"/>
+<line x1="3192.43" y1="6017.43" x2="3107.57" y2="5932.57" stroke="#0E5484" stroke-width="9"/>
+<line x1="3292.43" y1="6017.43" x2="3207.57" y2="5932.57" stroke="#0E5484" stroke-width="9"/>
+<text x="3428.75" y="5975" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(0 3428.75 5975)">100</text>
+<line x1="5900" y1="5975" x2="6100" y2="5975" stroke="#0E5484" stroke-width="9"/>
+<line x1="5942.43" y1="6017.43" x2="5857.57" y2="5932.57" stroke="#0E5484" stroke-width="9"/>
+<line x1="6142.43" y1="6017.43" x2="6057.57" y2="5932.57" stroke="#0E5484" stroke-width="9"/>
+<text x="6278.75" y="5975" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(0 6278.75 5975)">200</text>
+</g>
+<g id="A-ANNO" inkscape:groupmode="layer" inkscape:label="A-ANNO">
+<polygon points="-100,10602.5 2975,10602.5 2975,12642.5 -100,12642.5" fill="none" stroke="#333333" stroke-width="9"/>
+<text x="-64" y="10687.5" font-size="95" fill="#333333" text-anchor="start" dominant-baseline="central" font-weight="600">ROOM SCHEDULE</text>
+<line x1="-100" y1="10772.5" x2="2975" y2="10772.5" stroke="#333333" stroke-width="9"/>
+<text x="37.5" y="10857.5" font-size="76" fill="#888888" text-anchor="middle" dominant-baseline="central" font-weight="600">NO.</text>
+<text x="211" y="10857.5" font-size="76" fill="#888888" text-anchor="start" dominant-baseline="central" font-weight="600">NAME</text>
+<text x="2239" y="10857.5" font-size="76" fill="#888888" text-anchor="end" dominant-baseline="central" font-weight="600">AREA (CENTRELINE, m²)</text>
+<text x="2939" y="10857.5" font-size="76" fill="#888888" text-anchor="end" dominant-baseline="central" font-weight="600">NET AREA (m²)</text>
+<line x1="-100" y1="10942.5" x2="2975" y2="10942.5" stroke="#333333" stroke-width="9"/>
+<text x="-64" y="11027.5" font-size="95" fill="#888888" text-anchor="start" dominant-baseline="central" font-weight="600">Landing &amp; Bath</text>
+<text x="37.5" y="11197.5" font-size="95" fill="#333333" text-anchor="middle" dominant-baseline="central">01</text>
+<text x="211" y="11197.5" font-size="95" fill="#333333" text-anchor="start" dominant-baseline="central">Landing</text>
+<text x="2239" y="11197.5" font-size="95" fill="#333333" text-anchor="end" dominant-baseline="central">13.92</text>
+<text x="2939" y="11197.5" font-size="95" fill="#333333" text-anchor="end" dominant-baseline="central">12.57</text>
+<line x1="-100" y1="11282.5" x2="2975" y2="11282.5" stroke="#333333" stroke-width="6.5"/>
+<text x="37.5" y="11367.5" font-size="95" fill="#333333" text-anchor="middle" dominant-baseline="central">02</text>
+<text x="211" y="11367.5" font-size="95" fill="#333333" text-anchor="start" dominant-baseline="central">Family Bathroom</text>
+<text x="2239" y="11367.5" font-size="95" fill="#333333" text-anchor="end" dominant-baseline="central">6.16</text>
+<text x="2939" y="11367.5" font-size="95" fill="#333333" text-anchor="end" dominant-baseline="central">5.57</text>
+<line x1="-100" y1="11452.5" x2="2975" y2="11452.5" stroke="#333333" stroke-width="6.5"/>
+<text x="37.5" y="11537.5" font-size="95" fill="#333333" text-anchor="middle" dominant-baseline="central">03</text>
+<text x="211" y="11537.5" font-size="95" fill="#333333" text-anchor="start" dominant-baseline="central">Storage</text>
+<text x="2239" y="11537.5" font-size="95" fill="#333333" text-anchor="end" dominant-baseline="central">3.92</text>
+<text x="2939" y="11537.5" font-size="95" fill="#333333" text-anchor="end" dominant-baseline="central">3.31</text>
+<line x1="175" y1="11112.5" x2="175" y2="11622.5" stroke="#333333" stroke-width="6.5"/>
+<line x1="1175" y1="11112.5" x2="1175" y2="11622.5" stroke="#333333" stroke-width="6.5"/>
+<line x1="2275" y1="11112.5" x2="2275" y2="11622.5" stroke="#333333" stroke-width="6.5"/>
+<line x1="-100" y1="11622.5" x2="2975" y2="11622.5" stroke="#333333" stroke-width="6.5"/>
+<text x="-64" y="11707.5" font-size="95" fill="#888888" text-anchor="start" dominant-baseline="central" font-weight="600">SUBTOTAL</text>
+<text x="2239" y="11707.5" font-size="95" fill="#888888" text-anchor="end" dominant-baseline="central" font-weight="600">24.00</text>
+<text x="2939" y="11707.5" font-size="95" fill="#888888" text-anchor="end" dominant-baseline="central" font-weight="600">21.45</text>
+<line x1="-100" y1="11792.5" x2="2975" y2="11792.5" stroke="#333333" stroke-width="9"/>
+<text x="-64" y="11877.5" font-size="95" fill="#888888" text-anchor="start" dominant-baseline="central" font-weight="600">Sleeping Quarters</text>
+<text x="37.5" y="12047.5" font-size="95" fill="#333333" text-anchor="middle" dominant-baseline="central">04</text>
+<text x="211" y="12047.5" font-size="95" fill="#333333" text-anchor="start" dominant-baseline="central">Bedroom 1</text>
+<text x="2239" y="12047.5" font-size="95" fill="#333333" text-anchor="end" dominant-baseline="central">12.80</text>
+<text x="2939" y="12047.5" font-size="95" fill="#333333" text-anchor="end" dominant-baseline="central">11.74</text>
+<line x1="-100" y1="12132.5" x2="2975" y2="12132.5" stroke="#333333" stroke-width="6.5"/>
+<text x="37.5" y="12217.5" font-size="95" fill="#333333" text-anchor="middle" dominant-baseline="central">05</text>
+<text x="211" y="12217.5" font-size="95" fill="#333333" text-anchor="start" dominant-baseline="central">Bedroom 2</text>
+<text x="2239" y="12217.5" font-size="95" fill="#333333" text-anchor="end" dominant-baseline="central">11.20</text>
+<text x="2939" y="12217.5" font-size="95" fill="#333333" text-anchor="end" dominant-baseline="central">10.20</text>
+<line x1="175" y1="11962.5" x2="175" y2="12302.5" stroke="#333333" stroke-width="6.5"/>
+<line x1="1175" y1="11962.5" x2="1175" y2="12302.5" stroke="#333333" stroke-width="6.5"/>
+<line x1="2275" y1="11962.5" x2="2275" y2="12302.5" stroke="#333333" stroke-width="6.5"/>
+<line x1="-100" y1="12302.5" x2="2975" y2="12302.5" stroke="#333333" stroke-width="6.5"/>
+<text x="-64" y="12387.5" font-size="95" fill="#888888" text-anchor="start" dominant-baseline="central" font-weight="600">SUBTOTAL</text>
+<text x="2239" y="12387.5" font-size="95" fill="#888888" text-anchor="end" dominant-baseline="central" font-weight="600">24.00</text>
+<text x="2939" y="12387.5" font-size="95" fill="#888888" text-anchor="end" dominant-baseline="central" font-weight="600">21.94</text>
+<line x1="-100" y1="12472.5" x2="2975" y2="12472.5" stroke="#333333" stroke-width="9"/>
+<text x="-64" y="12557.5" font-size="95" fill="#333333" text-anchor="start" dominant-baseline="central" font-weight="600">TOTAL</text>
+<text x="2239" y="12557.5" font-size="95" fill="#333333" text-anchor="end" dominant-baseline="central" font-weight="600">48.00</text>
+<text x="2939" y="12557.5" font-size="95" fill="#333333" text-anchor="end" dominant-baseline="central" font-weight="600">43.39</text>
+<polygon points="3125,10602.5 4475,10602.5 4475,11112.5 3125,11112.5" fill="none" stroke="#333333" stroke-width="9"/>
+<text x="3152" y="10687.5" font-size="95" fill="#333333" text-anchor="start" dominant-baseline="central" font-weight="600">LEGEND</text>
+<line x1="3125" y1="10772.5" x2="4475" y2="10772.5" stroke="#333333" stroke-width="9"/>
+<path d="M 3152,10806.5 L 3348,10806.5 L 3348,10908.5 L 3152,10908.5 Z" fill="url(#poche)" fill-rule="nonzero"/>
+<polygon points="3152,10806.5 3348,10806.5 3348,10908.5 3152,10908.5" fill="none" stroke="#333333" stroke-width="9"/>
+<text x="3402" y="10857.5" font-size="95" fill="#333333" text-anchor="start" dominant-baseline="central">poche</text>
+<line x1="3125" y1="10942.5" x2="4475" y2="10942.5" stroke="#333333" stroke-width="6.5"/>
+<line x1="3152" y1="11078.5" x2="3348" y2="11078.5" stroke="#1b1b1b" stroke-width="9"/>
+<line x1="3152" y1="10976.5" x2="3348" y2="10976.5" stroke="#1b1b1b" stroke-width="9"/>
+<line x1="3152" y1="11040.25" x2="3348" y2="11040.25" stroke="#3a6ea5" stroke-width="9"/>
+<line x1="3152" y1="11014.75" x2="3348" y2="11014.75" stroke="#3a6ea5" stroke-width="9"/>
+<line x1="3152" y1="11027.5" x2="3201" y2="11065.75" stroke="#3a6ea5" stroke-width="6.5"/>
+<line x1="3152" y1="11027.5" x2="3201" y2="10989.25" stroke="#3a6ea5" stroke-width="6.5"/>
+<line x1="3348" y1="11027.5" x2="3299" y2="11065.75" stroke="#3a6ea5" stroke-width="6.5"/>
+<line x1="3348" y1="11027.5" x2="3299" y2="10989.25" stroke="#3a6ea5" stroke-width="6.5"/>
+<text x="3402" y="11027.5" font-size="95" fill="#333333" text-anchor="start" dominant-baseline="central">casement window</text>
+</g>
+<g><polygon points="6766.25,-1622.5 6653.75,-1262.5 6766.25,-1341.25 6878.75,-1262.5" fill="#333333" transform="rotate(0 6766.25 -1397.5)"/><text x="6766.25" y="-1726.5" font-size="130" fill="#333333" text-anchor="middle" dominant-baseline="central">N</text></g>
+<g><rect x="-100" y="9662.5" width="500" height="70" fill="#333333"/><rect x="400" y="9662.5" width="500" height="70" fill="none" stroke="#333333" stroke-width="9"/><text x="-100" y="9832.5" font-size="100" fill="#333333" text-anchor="start" dominant-baseline="central">0</text><text x="900" y="9832.5" font-size="100" fill="#333333" text-anchor="middle" dominant-baseline="central">1 m</text></g>
+<g><rect x="4400" y="9662.5" width="1700" height="690" fill="none" stroke="#333333" stroke-width="9"/><text x="4485" y="9777.5" font-size="76" fill="#888888" dominant-baseline="central">PROJECT</text><text x="6015" y="9777.5" font-size="95" fill="#333333" text-anchor="end" dominant-baseline="central">Two-Storey Terraced…</text><text x="4485" y="10007.5" font-size="76" fill="#888888" dominant-baseline="central">SCALE</text><text x="6015" y="10007.5" font-size="95" fill="#333333" text-anchor="end" dominant-baseline="central">1:50</text><line x1="4400" y1="9892.5" x2="6100" y2="9892.5" stroke="#333333" stroke-width="4.5"/><text x="4485" y="10237.5" font-size="76" fill="#888888" dominant-baseline="central">LEVEL</text><text x="6015" y="10237.5" font-size="95" fill="#333333" text-anchor="end" dominant-baseline="central">1 — First Floor</text><line x1="4400" y1="10122.5" x2="6100" y2="10122.5" stroke="#333333" stroke-width="4.5"/></g>
+</svg>

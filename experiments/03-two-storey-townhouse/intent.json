@@ -1,0 +1,54 @@
+{
+  "$schema": "https://archlang.uk/intent.schema.json",
+  "rooms": 9,
+  "grossInternalAreaM2": {
+    "min": 85,
+    "max": 95,
+    "source": "compact 2-storey terraced house (~85–95 m²)"
+  },
+  "roomsInclude": [
+    {
+      "concept": "living-room",
+      "windows": {
+        "min": 1,
+        "facing": "equator_side"
+      }
+    },
+    {
+      "concept": "kitchen",
+      "windows": {
+        "min": 1
+      }
+    },
+    {
+      "concept": "bedroom",
+      "count": {
+        "min": 2,
+        "max": 2
+      },
+      "windows": {
+        "min": 1,
+        "facing": "equator_side"
+      }
+    },
+    {
+      "concept": "bathroom",
+      "count": {
+        "min": 2
+      }
+    },
+    {
+      "concept": "hall",
+      "count": {
+        "min": 1
+      }
+    },
+    {
+      "concept": "storage",
+      "count": {
+        "min": 1
+      }
+    }
+  ],
+  "reachable": true
+}
