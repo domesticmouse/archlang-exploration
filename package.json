@@ -1,0 +1,11 @@
+{
+  "name": "archlang-exploration-docs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:pages": "node scripts/build-pages.mjs"
+  },
+  "devDependencies": {
+    "marked": "^15.0.0"
+  }
+}
